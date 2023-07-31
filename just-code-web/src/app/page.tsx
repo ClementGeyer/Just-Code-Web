@@ -1,3 +1,4 @@
+'use client';
 import './globals.css'
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
@@ -16,8 +17,8 @@ export default function Home() {
 
       <div className='mail'>
         <div className='mail-input-container'>
-          <input type='mail' className='mail-input' />
-          <div className='mail-logo' onClick={() => getEmail()}>
+          <input type='mail' className='mail-input' placeholder='example@xyz.com' />
+          <div className='mail-logo' onClick={getEmail}>
             <FontAwesomeIcon icon={faEnvelope} color='#00ADB5' className='mail-icon' />
           </div>
         </div>

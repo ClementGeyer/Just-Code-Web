@@ -6,6 +6,7 @@ import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import logo from './images/logo.png'
 
+
 export default function Home() {
 
   const [email, setEmail] = useState('');
@@ -47,8 +48,8 @@ export default function Home() {
         </div>
       </div>
 
-      <div>
-        {/* Embed video */}
+      <div className='video-example'>
+      <video loop autoPlay muted src={require("./videos/example.mp4")}/>
       </div>
     </div>
   )

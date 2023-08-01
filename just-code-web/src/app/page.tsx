@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import logo from './images/logo.png'
-
+import { createUser } from './api'
 
 export default function Home() {
 
@@ -19,12 +19,11 @@ export default function Home() {
     return emailPattern.test(email);
   }
 
-  const getEmail = () => {
+  async function getEmail() {
     let ismail = isEmail(email)
     if(ismail){
-
-    } else {
-
+      let user = await createUser(email);
+      console.log(user);
     }
   }
   

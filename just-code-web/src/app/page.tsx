@@ -39,7 +39,7 @@ export default function Home() {
         <p className='desc'>Sign up here to get the latest news</p>
       </div>
 
-      { hasSigned ?
+      { hasSigned == true ?
         <div className='mail'>
           <div className='mail-input-container'>
             <input type='mail' className='mail-input' placeholder='example@xyz.com' onChange={(e) => setEmail(e.target.value)} />
@@ -49,7 +49,7 @@ export default function Home() {
           </div>
         </div> : 
           <div>
-            <p>Thank you! You will be the first to know about JustCode release </p>
+            <p className='title'>Thank you! You will be the first to know about JustCode release </p>
           </div>
         }
 

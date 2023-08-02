@@ -10,6 +10,7 @@ import { createUser } from './api'
 export default function Home() {
 
   const [email, setEmail] = useState('');
+  const [hasSigned, setHasSigned] = useState(false);
   
   function isEmail(email: string) {
     // Regular expression pattern for email validation
@@ -22,8 +23,8 @@ export default function Home() {
   async function getEmail() {
     let ismail = isEmail(email)
     if(ismail){
-      let user = await createUser(email);
-      console.log(user);
+      await createUser(email);
+      setHasSigned(true);
     }
   }
   
@@ -38,14 +39,19 @@ export default function Home() {
         <p className='desc'>Sign up here to get the latest news</p>
       </div>
 
-      <div className='mail'>
-        <div className='mail-input-container'>
-          <input type='mail' className='mail-input' placeholder='example@xyz.com' onChange={(e) => setEmail(e.target.value)} />
-          <div className='mail-logo' onClick={getEmail}>
-            <FontAwesomeIcon icon={faEnvelope} color='#00ADB5' className='mail-icon' cursor="pointer"/>
+      { hasSigned ?
+        <div className='mail'>
+          <div className='mail-input-container'>
+            <input type='mail' className='mail-input' placeholder='example@xyz.com' onChange={(e) => setEmail(e.target.value)} />
+            <div className='mail-logo' onClick={getEmail}>
+              <FontAwesomeIcon icon={faEnvelope} color='#00ADB5' className='mail-icon' cursor="pointer"/>
+            </div>
           </div>
-        </div>
-      </div>
+        </div> : 
+          <div>
+            <p>Thank you! You will be the first to know about JustCode release </p>
+          </div>
+        }
 
       <div className='video-example'>
       <video loop autoPlay muted src={require("./videos/example.mp4")}/>

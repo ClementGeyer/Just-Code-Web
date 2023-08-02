@@ -89,3 +89,9 @@ body {
   width: 50%;
   margin-top: 2rem;
 }
+
+.thanks{
+  margin-top: 2rem;
+  color: var(--white);
+  text-align: center;
+}

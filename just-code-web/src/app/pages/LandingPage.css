@@ -1,0 +1,54 @@
+.landingPage{
+    margin-left: 5rem;
+}
+
+.landingPage h1{
+    color: white;
+    font-size: 4rem;
+}
+
+.landingScreenText p,
+.landingScreenText ul{
+    color: white;
+    margin-left: 3rem;
+}
+
+.landingScreenText p{
+    opacity: .5;
+    margin-top: 1rem;
+    margin-bottom: 8rem;
+    font-size: 1.25rem;
+    width: 70%;
+}
+
+.landingScreen{
+    display: flex;
+    width: 100%;
+    padding-top: 6rem;
+}
+
+.landingScreenText{
+    width: 60%;
+}
+
+.landingScreenText button{
+    border: 1px solid var(--blue);
+    background-color: var(--grey);
+    color: white;
+    margin: 6rem;
+    width: 45%;
+    height: 15%;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+
+.landingScreenText li{
+    list-style: none;
+    font-size: 1.25rem;
+}
+
+.landingScreen li:before{
+    content: '✓';
+    color: green;
+    margin-right: 1rem;
+}

@@ -1,9 +1,10 @@
 'use client';
 import React, { useState } from 'react';
-import './styles/globals.css'
 import NavBar from './components/NavBar';
-import './styles/LandingPage.css'
+import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
+import './styles/globals.css'
+import './styles/LandingPage.css'
 
 export default function Home() {
   
@@ -72,21 +73,9 @@ export default function Home() {
               <p>Any constructive feedback will be greatly appreciated !</p>
               { thanksReport && <p className="feedbackThanks">Your report has been submitted and will be checked, thank you for supporting!</p> }
               <form className="form" onSubmit={handleFeedbackSubmit}>
-                  <div className="Wrapper">
-                      <div className="Input">
-                          <input type="text" id="name" className="Input-text" placeholder="Enter your name, e.g. Michael Scott" required/>
-                          <label className="Input-label">Name</label>
-                      </div>
-                  </div>
-
-                  <div className="Wrapper">
-                      <div className="Input">
-                          <input type="text" id="feedback" className="Input-text" placeholder="Your feedback comment..." required/>
-                          <label className="Input-label">Feedback</label>
-                      </div>
-                  </div>
-
-                  <input type="submit" title="Send" className="feedback-submit" value="Send" disabled={thanksReport}/>
+                <InputBar id="name" placeholder="Enter your name, e.g. Michael Scott" label="Name" />
+                <InputBar id="text" placeholder="Feedback text..." label="Feedback" />
+                <input type="submit" title="Send" className="feedback-submit" value="Send" disabled={thanksReport}/>
               </form>
           </div>
       </div>

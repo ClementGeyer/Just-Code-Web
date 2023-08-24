@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import NavBar from '../components/NavBar';
 import '../styles/PricingPage.css'
-
+import '../styles/globals.css'
 
 export default function Home() {
 

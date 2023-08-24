@@ -205,4 +205,17 @@
     height: 5rem;
     border-radius: 1rem;
     border: 1px solid var(--blue);
+    cursor: pointer;
+  }
+
+  .feedback-submit:disabled,
+  .feedback-submit[disabled]{
+    cursor: auto;
+    opacity: 0.5;
+  }
+
+
+  .feedbackThanks{
+    font-size: 1.5rem;
+    color: rgb(74, 209, 74) !important
   }

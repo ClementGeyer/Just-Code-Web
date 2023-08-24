@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
-import '../globals.css'
-import './NavBar.css'
+import '../styles/globals.css'
+import '../styles/NavBar.css'
 
 export default function NavBar() {
 

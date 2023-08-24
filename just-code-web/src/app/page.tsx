@@ -1,8 +1,8 @@
 'use client';
 import React, { useState } from 'react';
-import './globals.css'
+import './styles/globals.css'
 import NavBar from './components/NavBar';
-import './LandingPage.css'
+import './styles/LandingPage.css'
 import { sendFeedback } from './api';
 
 export default function Home() {

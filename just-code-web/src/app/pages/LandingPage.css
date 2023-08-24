@@ -1,10 +1,13 @@
-.landingPage{
-    margin-left: 5rem;
-}
+/* GLOBAL */
 
-.landingPage h1{
+.landingPage{
+    margin: 0 7rem;
+}
+/* LANDING SCREEN */
+
+.landingScreen h1{
     color: white;
-    font-size: 4rem;
+    font-size: 3.5rem;
 }
 
 .landingScreenText p,
@@ -51,4 +54,41 @@
     content: '✓';
     color: green;
     margin-right: 1rem;
+}
+
+
+/* JSDOC Showcase bloc */
+
+.jsdocShowcaseBloc h1 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.jsdocShowcaseBloc p {
+    color: white;
+    opacity: .5;
+}
+
+.bloc{
+    display: flex;
+    flex-direction: row;
+    margin: 10rem 0;
+}
+
+.blocText{
+    width: 40%;
+}
+
+.blocText-reverse{
+    text-align: right;
+}
+
+.blocVideo{
+    width: 60%
+}
+
+/* temporaire */
+
+.blocVideo p {
+    text-align: center;
 }

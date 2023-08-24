@@ -18,8 +18,30 @@ export default function LandingPage() {
                     </ul>
                     <button>Get the extension!</button>
                 </div>
+
                 <p>video</p>
             </div>
+
+            <div className="jsdocShowcaseBloc">
+                    <div className="bloc">
+                        <div className="blocText">
+                            <h1>JSDoc compatible comments</h1>
+                            <p>Generating comments with JustCode allows you to generate a jsDoc HTML documentation website in no time without even thinking about your comments !</p>
+                        </div>
+                        <div className="blocVideo">
+                            <p>video</p>
+                        </div>
+                    </div>
+                    <div className="bloc">
+                        <div className="blocVideo">
+                            <p>video</p>
+                        </div>
+                        <div className="blocText blocText-reverse">
+                            <h1>Gain efficiency without giving up on documentation</h1>
+                            <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
+                        </div>
+                    </div>
+                </div>
         </div>
     )
 }

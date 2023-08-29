@@ -12,7 +12,6 @@ export default function NavBar() {
                 <Link href="/"><p>Home</p></Link>
                 <Link href="/pricing"><p>Pricing</p></Link>
                 <Link href="/login"><p>Login</p></Link>
-                <Link href="/signup"><p>Signup</p></Link>
             </div>
         </div>
     )

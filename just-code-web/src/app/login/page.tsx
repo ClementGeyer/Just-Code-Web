@@ -1,24 +1,24 @@
-'use client';
 import React, { useState } from 'react';
-import NavBar from '../components/NavBar';
 import '../styles/Login.css'
 import '../styles/globals.css'
-import InputBar from '../components/InputBar';
+import { getServerSession } from "next-auth/next"
+import { authOptions } from "./api/auth/[...nextauth]"
+import { useSession } from "next-auth/react"
 
-export default function Home() {
 
-    return(
-        <div className='main'>
-            <NavBar/>
+export default async function Home() {
 
-            <h1>Please Login to your account!</h1>
+    const { data: session } = useSession()
 
-            <form className='loginForm'>
-                <InputBar id="username" placeholder="Your username..." label="Username" />
-                <InputBar id="password" placeholder="Your password..." label="Password" />
+    console.log(session)
 
-                <input type="submit" title="Login" className="loginSubmit" value="Login"/>
-            </form>
-        </div>
-    )
+    if (session) {
+        return (
+          <>
+            <h1>Protected Page</h1>
+            <p>You can view this page because you are signed in.</p>
+          </>
+        )
+      }
+      return <p>Access Denied</p>
 }

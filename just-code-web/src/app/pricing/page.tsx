@@ -1,15 +1,12 @@
 'use client';
 import React, { useState } from 'react';
-import NavBar from '../components/NavBar';
 import '../styles/PricingPage.css'
 import '../styles/globals.css'
 
 export default function Home() {
 
     return(
-        <div className='main'>
-            <NavBar/>
-            
+        <div className='main'>          
             <h1>Our pricing plans!</h1>
 
             <div className='pricingCards'>

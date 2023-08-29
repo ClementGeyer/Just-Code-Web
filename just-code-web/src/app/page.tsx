@@ -29,8 +29,6 @@ export default function Home() {
 
   return (
     <div className='main'>
-      <NavBar/>
-
       <div className="landingPage">
           <div className='landingScreen'>
               <div className='landingScreenText'>

@@ -15,7 +15,7 @@
   --grey: #393E46;
   --blue: #00ADB5;
   --white: #EEEEEE;
-  --font-family: "Outfit", serif;
+  --fontFamily: "Monaco", monospace;
   --fontSizeSm: 1.2rem;
   --fontSizeMd: 1.6rem;
   --fontSizeLg: 2.1rem;
@@ -55,7 +55,7 @@ h1{
 }
 
 hr{
-  margin-top: 11rem !important;
+  margin: 11rem 0 !important;
 }
 
 button{

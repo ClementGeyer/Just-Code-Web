@@ -3,7 +3,17 @@ import React, { useState } from 'react';
 import '../styles/PricingPage.css'
 import '../styles/globals.css'
 
-export default function Home() {
+export default function Pricing() {
+
+    const [isYealy, setIsYearly] = useState(true)
+
+    function switchPlans(isChecked: boolean) {
+        if(isChecked){
+            setIsYearly(false)
+        } else {
+            setIsYearly(true)
+        }
+    }
 
     return(
         <div className='main'>          
@@ -24,7 +34,13 @@ export default function Home() {
                 </div>
                 
                 <div className='payedPlan'>
-                    <h2>Premium plan</h2>
+                    <div className="switchWrap">
+                        <label className="switch">
+                            <input type="checkbox" onChange={(e) => switchPlans(e.target.checked)}/>
+                            <span className="slider round"></span>
+                        </label>
+                    </div>
+                    <h2>Premium plan - {isYealy ? "Yearly" : "Monthly"}</h2>
                     <ul>
                         <li>sfbfsbfda</li>
                         <li>bfbfsbsbb</li>
@@ -35,6 +51,7 @@ export default function Home() {
                         <li>sdvsvs</li>
                     </ul>
                     <div className='buttonWrap'>
+                        <p className="promoText">Save 15%</p>
                         <button className='button grey'>Subscribe $9.99/mo</button>
                     </div>
                 </div>

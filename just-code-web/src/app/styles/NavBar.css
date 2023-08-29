@@ -1,6 +1,6 @@
 .navbar{
-    display: block;
-    float: right;
+    display: flex;
+    justify-content: space-between;
     width: 100%;
     margin: 1rem 1rem 1rem 0;
 }
@@ -19,4 +19,9 @@
 
 .navbarElements p:hover{
     color: var(--blue)
+}
+
+.navbarLogo{
+    height: 5rem;
+    width: auto;
 }

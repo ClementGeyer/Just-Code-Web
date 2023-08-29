@@ -4,6 +4,8 @@ import '../styles/globals.css'
 import '../styles/NavBar.css'
 import Link from 'next/link';
 import { useSession } from 'next-auth/react'
+import logo from '../images/logo.png'
+import Image from 'next/image';
 
 export default function NavBar() {
 
@@ -11,6 +13,7 @@ export default function NavBar() {
 
     return(
         <div className="navbar">
+            <a href='/'><Image src={logo} className="navbarLogo" alt="Logo"/></a>
             <div className="navbarElements">
                 <Link href="/"><p>Home</p></Link>
                 <Link href="/pricing"><p>Pricing</p></Link>

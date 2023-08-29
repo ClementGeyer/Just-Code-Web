@@ -1,6 +1,5 @@
 'use client';
 import React, { useState } from 'react';
-import NavBar from './components/NavBar';
 import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
 import './styles/globals.css'
@@ -45,6 +44,8 @@ export default function Home() {
               <p>video</p>
           </div>
 
+          <hr/>
+
           <div className="jsdocShowcaseBloc">
               <div className="bloc">
                   <div className="blocText">
@@ -60,11 +61,13 @@ export default function Home() {
                       <p>video</p>
                   </div>
                   <div className="blocText blocText-reverse">
-                      <h1>Gain efficiency without giving up on documentation</h1>
+                      <h1 className="h1-reverse">Gain efficiency without giving up on documentation</h1>
                       <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
                   </div>
               </div>
           </div>
+
+          <hr/>
 
           <div className="feedback">
               <h1>Send a feedback</h1>

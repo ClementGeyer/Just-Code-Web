@@ -50,13 +50,16 @@ body {
   line-height: var(--lineHeightMd);
 }
 
+h1{
+  font-size: var(--fontSizeXl);
+}
+
+hr{
+  margin-top: 11rem !important;
+}
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
-}
-
-html {
-  font-size: 10px;
 }

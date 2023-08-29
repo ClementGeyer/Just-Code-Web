@@ -7,20 +7,19 @@
 
 .landingScreen h1{
     color: white;
-    font-size: 3.5rem;
+    text-align: left;
 }
 
 .landingScreenText p,
 .landingScreenText ul{
     color: white;
-    margin-left: 3rem;
+    margin-left: 1rem;
 }
 
 .landingScreenText p{
     opacity: .5;
     margin-top: 1rem;
     margin-bottom: 8rem;
-    font-size: 1.25rem;
     width: 70%;
 }
 
@@ -61,12 +60,17 @@
 
 .jsdocShowcaseBloc h1 {
     color: white;
-    font-size: 2.5rem;
+    text-align: left;
+}
+
+.h1-reverse{
+    text-align: right !important;
 }
 
 .jsdocShowcaseBloc p {
     color: white;
     opacity: .5;
+    margin-left: 1rem;
 }
 
 .bloc{
@@ -81,6 +85,10 @@
 
 .blocText-reverse{
     text-align: right;
+}
+
+.blocText-reverse p{
+    margin-right: 1.5rem;
 }
 
 .blocVideo{
@@ -103,7 +111,6 @@
 
 .feedback h1{
     color: white;
-    font-size: 2.5rem;
 }
 
 .feedback p{

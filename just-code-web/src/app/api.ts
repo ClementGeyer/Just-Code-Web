@@ -1,9 +1,9 @@
 import axios from "axios";
 import { apiUrl, localhostUrl } from "./const";
 
-export async function createUser(email: String){
+export async function findOrCreateUser(sessionUser: any){
     try {
-        const {data} = await axios.post( apiUrl + "/createUser", { email: email },);
+        const {data} = await axios.post( localhostUrl + "/findOrCreateUser", { user: sessionUser },);
         return data;
       } catch (err: any) {
         console.log(err)

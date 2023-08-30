@@ -2,6 +2,7 @@
     display: flex;
     justify-content: space-between;
     width: 100%;
+    align-items: center;
     margin: 1rem 1rem 1rem 0;
 }
 
@@ -9,6 +10,7 @@
     display: flex;
     flex-direction: row;
     justify-content: right;
+    align-items: center;
 }
 
 .navbarElements p{
@@ -17,11 +19,47 @@
     color: white;
 }
 
-.navbarElements p:hover{
+.navbarElements .pLinksHover:hover{
     color: var(--blue)
 }
 
 .navbarLogo{
     height: 5rem;
     width: auto;
+}
+
+.loginGithub{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    align-items: center;
+    height: 5rem;
+    width: 45%;
+    margin-left: 4rem;
+    background-color: black;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.loginGithub p{
+    font-size: var(--fontSizeSm) !important;
+    margin: 0;
+    margin-left: 1rem;
+}
+
+.gitHubLogo{
+    width: auto;
+    height: 2.5rem;
+}
+
+.logout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(230, 11, 11, 0.911);
+    width: 3rem;
+    height: 3rem;
+    border-radius: .5rem;
+    cursor: pointer;
 }

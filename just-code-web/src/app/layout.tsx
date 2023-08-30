@@ -13,6 +13,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="stylesheet" href="/node_modules/@fortawesome/fontawesome-free/css/all.css"/>
+      </head>
       <body>
         <AuthProvider>
           <NavBar/>

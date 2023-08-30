@@ -1,7 +1,7 @@
 h1{
     color: white;
     text-align: center;
-    padding-top: 10rem;
+    padding-top: 5rem;
 }
 
 .pricingCards{
@@ -32,13 +32,14 @@ h1{
     color: white;
     text-align: center;
     margin-top: 2rem;
+    font-size: var(--fontSizeLg);
 }
 
 .pricingCards ul{
     display: flex; 
     flex-direction: column;
-    align-items: center;
-    margin-top: 2.5rem;
+    margin-left: 2.5rem;
+    margin-top: 3rem;
 }
 
 .pricingCards li{
@@ -55,10 +56,10 @@ h1{
 }
 
 .pricingCards .payedPlan .buttonWrap{
-    margin-top: 6rem !important;
+    margin-top: 12rem !important;
 }
 
-.pricingCards .button{
+.pricing .button{
     width: 70%;
     height: 5rem;
     margin: auto;
@@ -67,18 +68,25 @@ h1{
     font-size: 1.25rem;
 }
 
-.pricingCards .button.grey{
+.pricing .button.grey{
     background-color: var(--grey);
 }
 
-.pricingCards .button.blue{
+.pricing .button.blue{
     background-color: var(--blue);
 }
 
-.promoText{
-    color: rgb(212, 11, 11);
-    text-align: center;
+.pricingCards li{
+  list-style: none;
+  text-align: left;
 }
+
+.pricingCards li:before{
+  content: '✓';
+  color: green;
+  margin-right: 1rem;
+}
+
 
 .switchWrap{
     display: flex;

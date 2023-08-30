@@ -3,23 +3,34 @@ import React, { useState } from 'react';
 import '../styles/globals.css'
 import '../styles/NavBar.css'
 import Link from 'next/link';
-import { useSession } from 'next-auth/react'
+import { signIn, signOut, useSession } from "next-auth/react";
 import logo from '../images/logo.png'
 import Image from 'next/image';
+import gitHubLogo from '../images/github-mark-white.png'
+import { faRightFromBracket } from '@fortawesome/free-solid-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
 export default function NavBar() {
 
-    const { data: session, status } = useSession()
+    const { status } = useSession()
 
     return(
         <div className="navbar">
             <a href='/'><Image src={logo} className="navbarLogo" alt="Logo"/></a>
             <div className="navbarElements">
-                <Link href="/"><p>Home</p></Link>
-                <Link href="/pricing"><p>Pricing</p></Link>
-                { !session && <Link href="/api/auth/signin"><p>Login</p></Link>}
-                { session && <Link href="/dashboard"><p>Dashboard</p></Link>}
-                { session && <Link href="/api/auth/signout"><p>Logout</p></Link>}
+                <Link href="/"><p className='pLinksHover'>Home</p></Link>
+                <Link href="/pricing"><p className='pLinksHover'>Pricing</p></Link>
+                { status === "authenticated" ? (
+                    <>
+                        <Link href="/dashboard"><p className='pLinksHover'>Dashboard</p></Link>
+                        <a className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} style={{color: "#ffffff"}} /></a>
+                    </>
+                ) : (
+                    <a className="loginGithub" onClick={() => signIn("github")}>
+                        <Image className="gitHubLogo" src={gitHubLogo} alt="gitHubLogo"/>
+                        <p>|  Login with GitHub</p>
+                    </a>
+                )}
             </div>
         </div>
     )

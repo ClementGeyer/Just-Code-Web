@@ -16,17 +16,17 @@ export default function Pricing() {
     }
 
     return(
-        <div className='main'>          
+        <div className='pricing'>          
             <h1>Our pricing plans!</h1>
 
             <div className='pricingCards'>
                 <div className='freePlan'>
                     <h2>Free plan</h2>
                     <ul>
-                        <li>aqdqsdg</li>
-                        <li>qqsdsqdfb</li>
-                        <li>cggshf</li>
-                        <li>fbdcxbfd</li>
+                        <li>Single line comments</li>
+                        <li>AI enhanced</li>
+                        <li>Supports JS/TS</li>
+                        <li>GitHub issues support</li>
                     </ul>
                     <div className='buttonWrap'>
                         <button className='button blue'>Get the extension!</button>
@@ -42,17 +42,14 @@ export default function Pricing() {
                     </div>
                     <h2>Premium plan - {isYealy ? "Yearly" : "Monthly"}</h2>
                     <ul>
-                        <li>sfbfsbfda</li>
-                        <li>bfbfsbsbb</li>
-                        <li>sfbdbfs</li>
-                        <li>sdvsvs</li>
-                        <li>sdvsvs</li>
-                        <li>sdvsvs</li>
-                        <li>sdvsvs</li>
+                        <li>Single line & Docstrings comments</li>
+                        <li>AI enhanced</li>
+                        <li>JSDoc compatible</li>
+                        <li>Supports JS/TS/ReactJS</li>
+                        <li>E-mail support</li>
                     </ul>
                     <div className='buttonWrap'>
-                        <p className="promoText">Save 15%</p>
-                        <button className='button grey'>Subscribe $9.99/mo</button>
+                        <button className='button grey'>Upgrade { isYealy ? "$59" :"$6.99"}</button>
                     </div>
                 </div>
             </div>

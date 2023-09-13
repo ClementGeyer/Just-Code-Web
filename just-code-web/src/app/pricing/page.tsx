@@ -5,13 +5,13 @@ import '../styles/globals.css'
 
 export default function Pricing() {
 
-    const [isYealy, setIsYearly] = useState(true)
+    const [isYealy, setIsYearly] = useState(false)
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
-            setIsYearly(false)
-        } else {
             setIsYearly(true)
+        } else {
+            setIsYearly(false)
         }
     }
 
@@ -19,9 +19,19 @@ export default function Pricing() {
         <div className='pricing'>          
             <h1>Our pricing plans!</h1>
 
+            <div className="switchWrap">
+                <p className={isYealy ? "opac": ""}>Monthly</p>
+                <label className="switch">
+                    <input type="checkbox" onChange={(e) => switchPlans(e.target.checked)}/>
+                    <span className="slider round"></span>
+                </label>
+                <p className={isYealy ? "": "opac"}>Annualy</p>
+            </div>
+
             <div className='pricingCards'>
                 <div className='freePlan'>
                     <h2>Free plan</h2>
+                    <h3>$0<span>{isYealy ? "/year" : "/month"}</span></h3>
                     <ul>
                         <li>Single line comments</li>
                         <li>AI enhanced</li>
@@ -29,18 +39,13 @@ export default function Pricing() {
                         <li>GitHub issues support</li>
                     </ul>
                     <div className='buttonWrap'>
-                        <button className='button blue'>Get the extension!</button>
+                        <button className='button grey'>Get extension</button>
                     </div>
                 </div>
                 
                 <div className='payedPlan'>
-                    <div className="switchWrap">
-                        <label className="switch">
-                            <input type="checkbox" onChange={(e) => switchPlans(e.target.checked)}/>
-                            <span className="slider round"></span>
-                        </label>
-                    </div>
-                    <h2>Premium plan - {isYealy ? "Yearly" : "Monthly"}</h2>
+                    <h2>Premium plan</h2>
+                    <h3>{isYealy ? "$89" : "$9"}<span>{isYealy ? "/year" : "/month"}</span></h3>
                     <ul>
                         <li>Single line & Docstrings comments</li>
                         <li>AI enhanced</li>
@@ -49,7 +54,7 @@ export default function Pricing() {
                         <li>E-mail support</li>
                     </ul>
                     <div className='buttonWrap'>
-                        <button className='button grey'>Upgrade { isYealy ? "$59" :"$6.99"}</button>
+                        <button className='button blue'>Buy plan</button>
                     </div>
                 </div>
             </div>

@@ -10,12 +10,11 @@ export default function Home() {
   const [thanksReport, setThanksReport] = useState(false);
 
   const handleFeedbackSubmit = async(event: any) => {
-    console.log(event)
     event.preventDefault()
 
     const data = {
         name: event.target.name.value,
-        feedback: event.target.feedback.value,
+        feedback: event.target.text.value,
     }
 
     const result = await sendFeedback(data.name, data.feedback)

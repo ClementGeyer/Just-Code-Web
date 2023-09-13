@@ -34,8 +34,7 @@
 }
 
 .landingScreenText button{
-    border: 1px solid var(--blue);
-    background-color: var(--grey);
+    background-color: var(--blue);
     color: white;
     margin: 6rem;
     width: 45%;
@@ -51,7 +50,7 @@
 
 .landingScreen li:before{
     content: '✓';
-    color: green;
+    color: white;
     margin-right: 1rem;
 }
 
@@ -131,13 +130,19 @@
 }
 
   .feedback-submit{
-    background-color: var(--grey);
+    background-color: var(--blue);
     color: white;
-    width: 30%;
+    margin: 6rem;
+    width: 20%;
     height: 5rem;
     border-radius: 1rem;
-    border: 1px solid var(--blue);
+    font-size: 1.5rem;
     cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .feedback-submit:hover {
+    transform: scale(0.95);
   }
 
   .feedback-submit:disabled,

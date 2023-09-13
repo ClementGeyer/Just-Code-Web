@@ -14,9 +14,9 @@ export default async function Dashboard() {
 
       return (
         <div className="dashboard"> 
-          <h1>Hello {dbUser.name}</h1>
+          <h1>Hello {dbUser.name} !</h1>
           <p>Your plan: {dbUser.premium ? "Premium" : "Free"}</p>
-          <p>Statistics will come soon...</p>
+          <p className="stats">Statistics will come soon...</p>
           {/* Cancel subscribtion */}
         </div>
       )

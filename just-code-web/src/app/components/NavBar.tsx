@@ -25,7 +25,12 @@ export default function NavBar() {
                         <Link href="/dashboard"><p className='pLinksHover'>Dashboard</p></Link>
                         <a className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} style={{color: "#ffffff"}} /></a>
                     </>
-                ) : (
+                ) : status === "loading" ? (
+                    <>
+                        <p>Loading...</p>
+                    </>
+                )
+                : (
                     <a className="loginGithub" onClick={() => signIn("github")}>
                         <Image className="gitHubLogo" src={gitHubLogo} alt="gitHubLogo"/>
                         <p>|  Login with GitHub</p>

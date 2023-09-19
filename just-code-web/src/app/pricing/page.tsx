@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import '../styles/PricingPage.css'
 import '../styles/globals.css'
+import { createCheckoutSession } from '../api';
 
 export default function Pricing() {
 
@@ -14,6 +15,10 @@ export default function Pricing() {
             setIsYearly(false)
         }
     }
+
+    const handleCheckoutSubmit = async(event: any) => {
+        const result = await createCheckoutSession()
+      }
 
     return(
         <div className='pricing'>          
@@ -53,8 +58,11 @@ export default function Pricing() {
                         <li>Supports JS/TS/ReactJS</li>
                         <li>E-mail support</li>
                     </ul>
+
                     <div className='buttonWrap'>
-                        <button className='button blue'>Buy plan</button>
+                        <form onSubmit={handleCheckoutSubmit} method="POST">
+                            <button type="submit" id="checkout-button" className='button blue'>Buy plan</button>
+                        </form>
                     </div>
                 </div>
             </div>

@@ -18,3 +18,12 @@ export async function sendFeedback(name: String, feedback: String){
     console.log(err)
   }
 }
+
+export async function createCheckoutSession(){
+  try{
+    const {data} = await axios.post( localhostUrl + "/create-checkout-session")
+    return data;
+  } catch(err: any){
+    console.log(err)
+  }
+}

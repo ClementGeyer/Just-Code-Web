@@ -16,3 +16,23 @@
     margin-top: 15rem;
 }
 
+.button{
+    width: 20%;
+    height: 5rem;
+    margin: auto;
+    border-radius: 1rem;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.button.blue{
+    background-color: var(--blue);
+}
+
+.buttonWrap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7rem;
+}

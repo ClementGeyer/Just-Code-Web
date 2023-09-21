@@ -27,3 +27,12 @@ export async function createCheckoutSession(){
     console.log(err)
   }
 }
+
+export async function activateFreeTrial(sessionUser: any){
+  try{
+    const {data} = await axios.post( localhostUrl + "/activateFreeTrial", { user: sessionUser } )
+    return data;
+  } catch(err: any){
+    console.log('errrrr', err)
+  }
+}

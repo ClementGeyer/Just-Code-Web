@@ -19,9 +19,9 @@ export async function sendFeedback(name: String, feedback: String){
   }
 }
 
-export async function createCheckoutSession(){
+export async function createCheckoutSession(yearly: Boolean){
   try{
-    const {data} = await axios.post( localhostUrl + "/create-checkout-session")
+    const {data} = await axios.post( localhostUrl + "/create-checkout-session", { yearly: yearly })
     return data;
   } catch(err: any){
     console.log(err)

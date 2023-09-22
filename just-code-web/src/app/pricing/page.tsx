@@ -6,7 +6,7 @@ import { createCheckoutSession } from '../api';
 
 export default function Pricing() {
 
-    const [isYealy, setIsYearly] = useState(false)
+    const [isYearly, setIsYearly] = useState(false)
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
@@ -17,7 +17,14 @@ export default function Pricing() {
     }
 
     const handleCheckoutSubmit = async(event: any) => {
-        const result = await createCheckoutSession()
+        await createCheckoutSession(isYearly).then(response => {
+            if(response) {
+                window.location.href = response
+            }
+        })
+        .catch((error) => {
+            console.log(error);
+        });
       }
 
     return(
@@ -25,18 +32,18 @@ export default function Pricing() {
             <h1>Our pricing plans!</h1>
 
             <div className="switchWrap">
-                <p className={isYealy ? "opac": ""}>Monthly</p>
+                <p className={isYearly ? "opac": ""}>Monthly</p>
                 <label className="switch">
                     <input type="checkbox" onChange={(e) => switchPlans(e.target.checked)}/>
                     <span className="slider round"></span>
                 </label>
-                <p className={isYealy ? "": "opac"}>Annualy</p>
+                <p className={isYearly ? "": "opac"}>Annualy</p>
             </div>
 
             <div className='pricingCards'>
                 <div className='freePlan'>
                     <h2>Free plan</h2>
-                    <h3>$0<span>{isYealy ? "/year" : "/month"}</span></h3>
+                    <h3>$0<span>{isYearly ? "/year" : "/month"}</span></h3>
                     <ul>
                         <li>Single line comments</li>
                         <li>AI enhanced</li>
@@ -50,7 +57,7 @@ export default function Pricing() {
                 
                 <div className='payedPlan'>
                     <h2>Premium plan</h2>
-                    <h3>{isYealy ? "$89" : "$9"}<span>{isYealy ? "/year" : "/month"}</span></h3>
+                    <h3>{isYearly ? "$89" : "$9"}<span>{isYearly ? "/year" : "/month"}</span></h3>
                     <ul>
                         <li>Single line & Docstrings comments</li>
                         <li>AI enhanced</li>

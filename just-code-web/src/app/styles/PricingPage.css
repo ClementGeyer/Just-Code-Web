@@ -82,14 +82,6 @@ h1{
     font-weight: 600;
 }
 
-.pricing .button.grey{
-    background-color: var(--grey);
-}
-
-.pricing .button.blue{
-    background-color: var(--blue);
-}
-
 .pricingCards li{
   list-style: none;
   text-align: left;

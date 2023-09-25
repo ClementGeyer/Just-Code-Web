@@ -62,6 +62,14 @@ button{
   transition: all 0.3s ease-in-out;
 }
 
+.button.grey{
+  background-color: var(--grey);
+}
+
+.button.blue{
+  background-color: var(--blue);
+}
+
 button:hover {
   transform: scale(0.95);
 }

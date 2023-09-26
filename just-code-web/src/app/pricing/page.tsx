@@ -3,10 +3,14 @@ import React, { useState } from 'react';
 import '../styles/PricingPage.css'
 import '../styles/globals.css'
 import { createCheckoutSession } from '../api';
+import { useSession } from 'next-auth/react';
+import { signIn } from 'next-auth/react';
 
 export default function Pricing() {
 
     const [isYearly, setIsYearly] = useState(false)
+
+    const { status } = useSession()
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
@@ -16,16 +20,20 @@ export default function Pricing() {
         }
     }
 
-    const handleCheckoutSubmit = async(event: any) => {
-        await createCheckoutSession(isYearly).then(response => {
-            if(response) {
-                window.location.href = response
-            }
-        })
-        .catch((error) => {
-            console.log(error);
-        });
-      }
+    const handleCheckoutSubmit = async() => {
+        if (status === "authenticated") {
+            await createCheckoutSession(isYearly).then(response => {
+                if(response) {
+                    window.location.href = response
+                }
+            })
+            .catch((error) => {
+                console.log(error);
+            });
+        } else {
+            signIn("github")
+        }
+    }
 
     return(
         <div className='pricing'>          

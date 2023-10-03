@@ -4,6 +4,7 @@ import { findOrCreateUser } from "../api";
 import '../styles/Dashboard.css'
 import '../styles/globals.css'
 import ActivateFreeTrialButton from "../components/ActivateFreeTrialButton";
+import CancelSubscriptionButton from "../components/CancelSubscriptionButton";
 
 export default async function Dashboard() {
 
@@ -16,6 +17,19 @@ export default async function Dashboard() {
       return 16 - diffDays
     }
 
+    function calculatePremiumLimitDate(lastPayment: any, planType: boolean){
+      let endDate = new Date(lastPayment);
+      // Monthly
+      if(planType){
+        endDate.setMonth(lastPayment.getMonth() + 1)
+      } 
+      //Yearly
+      else {
+        endDate.setFullYear(lastPayment.getFullYear() + 1)
+      }
+      return endDate.toLocaleDateString()
+    }
+    
     if (session && session.user && session.user.email) {
       const user = await findOrCreateUser(session.user)
       
@@ -30,17 +44,21 @@ export default async function Dashboard() {
           <h1>Hello {user.name} !</h1>
           <p>Your plan: {user.premium ? "Premium" : "Free"}</p>
           {
-            user.freeTrial === null && <ActivateFreeTrialButton sessionUser={user}/>
+            user.premium && <p>{ user.subscriptionStatus === "paid" ? "Next payment: " : "Premium canceled, access available until :" } {user.subscriptionPlan === "monthly" ? calculatePremiumLimitDate(new Date(user.lastPaymentDate), true) : calculatePremiumLimitDate(new Date(user.lastPaymentDate), false)}</p>
           }
           {
-            daysLeft > 0 ? <div>
+            (user.freeTrial === null && !user.premium) && <ActivateFreeTrialButton sessionUser={user}/>
+          }
+          {
+            (daysLeft > 0 && !user.premium) && <div>
               <p>Free trial start date : {freeTrialStartDate.toLocaleDateString()}</p>
               <p>{daysLeft} days left</p>
             </div>
-            : <p>Free trial is over</p>
           }
           <p className="stats">Statistics will come soon...</p>
-          {/* Cancel subscribtion */}
+          {
+            user.subscriptionStatus === "paid" && <CancelSubscriptionButton sessionUser={user}/>
+          }
         </div>
       )
     }

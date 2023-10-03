@@ -10,7 +10,7 @@ export default function Pricing() {
 
     const [isYearly, setIsYearly] = useState(false)
 
-    const { status } = useSession()
+    const { status, data } = useSession()
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
@@ -22,7 +22,7 @@ export default function Pricing() {
 
     const handleCheckoutSubmit = async() => {
         if (status === "authenticated") {
-            await createCheckoutSession(isYearly).then(response => {
+            await createCheckoutSession(isYearly, data.user?.email).then(response => {
                 if(response) {
                     window.location.href = response
                 }

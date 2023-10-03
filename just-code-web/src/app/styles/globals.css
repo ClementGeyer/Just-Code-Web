@@ -15,6 +15,7 @@
   --grey: #393E46;
   --blue: #00ADB5;
   --white: #EEEEEE;
+  --red: #8b1e1e;
   --fontFamily: Verdana, Arial, Helvetica, sans-serif;
   --fontSizeSm: 1.2rem;
   --fontSizeMd: 1.6rem;
@@ -68,6 +69,10 @@ button{
 
 .button.blue{
   background-color: var(--blue);
+}
+
+.button.red{
+  background-color: var(--red);
 }
 
 button:hover {

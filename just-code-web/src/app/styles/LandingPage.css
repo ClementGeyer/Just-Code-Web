@@ -156,4 +156,15 @@
     font-size: 1.5rem;
     color: rgb(74, 209, 74) !important
   }
+
+  .videos{
+    width: 60rem;
+  }
+
+  .videoBloc{
+    display: flex;
+    justify-content: right;
+    align-items: baseline;
+    margin-top: 4rem;
+  }
   

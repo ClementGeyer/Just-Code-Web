@@ -4,6 +4,8 @@ import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
 import './styles/globals.css'
 import './styles/LandingPage.css'
+import MainDemo from "./videos/main_demo.mp4";
+import JSDocDemo from "./videos/jsdoc_demo.mp4";
 
 export default function Home() {
   
@@ -40,7 +42,11 @@ export default function Home() {
                   <button>Get the extension!</button>
               </div>
 
-              <p>video</p>
+            <div className='videoBloc'>
+                <video autoPlay loop muted className='videos'>
+                    <source src={MainDemo} type="video/mp4" />
+                </video>
+            </div>
           </div>
 
           <hr/>
@@ -51,14 +57,18 @@ export default function Home() {
                       <h1>JSDoc compatible comments</h1>
                       <p>Generating comments with JustCode allows you to generate a jsDoc HTML documentation website in no time without even thinking about your comments !</p>
                   </div>
-                  <div className="blocVideo">
-                      <p>video</p>
-                  </div>
+                  <div className='videoBloc'>
+                <video autoPlay loop muted className='videos'>
+                    <source src={JSDocDemo} type="video/mp4" />
+                </video>
+            </div>
               </div>
               <div className="bloc">
-                  <div className="blocVideo">
-                      <p>video</p>
-                  </div>
+                    <div className='videoBloc'>
+                        <video autoPlay loop muted className='videos'>
+                            <source src={MainDemo} type="video/mp4" />
+                        </video>
+                    </div>
                   <div className="blocText blocText-reverse">
                       <h1 className="h1-reverse">Gain efficiency without giving up on documentation</h1>
                       <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>

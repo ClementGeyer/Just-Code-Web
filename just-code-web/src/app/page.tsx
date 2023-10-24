@@ -32,14 +32,14 @@ export default function Home() {
       <div className="landingPage">
           <div className='landingScreen'>
               <div className='landingScreenText'>
-                  <h1>JustCode - AI extension commenting tool!</h1>
-                  <p>Write the documentation for your project in a few minutes only by letting the AI understand and summarize your code in a comment.</p>
+                  <h1>Spend Less Time Commenting, More Time Innovating</h1>
+                  <p>Simplify Your Workflow, let AI Handle Your Comments</p>
                   <ul>
-                      <li>Gain efficiency</li>
+                      <li>Boost Your Efficiency</li>
                       <li>Accurate comments</li>
-                      <li>Make JSDoc documentation website</li>
+                      <li>Generate JSDoc documentation website</li>
                   </ul>
-                  <button>Get the extension!</button>
+                  <button>Download</button>
               </div>
 
             <div className='videoBloc'>
@@ -50,10 +50,11 @@ export default function Home() {
           </div>
 
           <div className="jsdocShowcaseBloc">
+            <h1 className='jsdocShowcaseTitle'>Features</h1>
               <div className="bloc">
                   <div className="blocText">
                       <h1>JSDoc compatible comments</h1>
-                      <p>Generating comments with JustCode allows you to generate a jsDoc HTML documentation website in no time without even thinking about your comments !</p>
+                      <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
                   </div>
                   <div className='videoBloc'>
                 <video autoPlay loop muted className='videos'>

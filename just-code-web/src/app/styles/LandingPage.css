@@ -56,7 +56,6 @@
     margin-right: 1rem;
 }
 
-
 /* JSDOC Showcase bloc */
 
 .jsdocShowcaseBloc{
@@ -180,5 +179,16 @@
     justify-content: right;
     align-items: baseline;
     margin-top: 4rem;
+    border: 4px solid;
+    border-color: var(--blue) var(--grey) var(--grey) var(--blue);
   }
+
+  .mainvideo{
+    padding: 1rem;
+    height: 30%;
+    border: 4px solid;
+    border-color: var(--blue) white white var(--blue);
+    margin-top: 8rem;
+    background-color: #1F1F1F;
+}
   

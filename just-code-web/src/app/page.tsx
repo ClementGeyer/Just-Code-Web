@@ -42,7 +42,7 @@ export default function Home() {
                   <button>Download</button>
               </div>
 
-            <div className='videoBloc'>
+            <div className='videoBloc mainvideo'>
                 <video autoPlay loop muted className='videos'>
                     <source src={MainDemo} type="video/mp4" />
                 </video>

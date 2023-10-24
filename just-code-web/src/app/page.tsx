@@ -49,8 +49,6 @@ export default function Home() {
             </div>
           </div>
 
-          <hr/>
-
           <div className="jsdocShowcaseBloc">
               <div className="bloc">
                   <div className="blocText">
@@ -76,7 +74,6 @@ export default function Home() {
               </div>
           </div>
 
-          <hr/>
 
           <div className="feedback">
               <h1>Send a feedback</h1>

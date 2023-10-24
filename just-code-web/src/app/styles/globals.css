@@ -44,7 +44,6 @@
 }
 
 body {
-  margin: 0 6rem;
   background-color: var(--dark-grey);
   font-family: var(--fontFamily);
   font-size: var(--fontSizeMd);

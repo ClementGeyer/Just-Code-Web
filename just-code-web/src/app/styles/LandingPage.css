@@ -1,7 +1,7 @@
 /* GLOBAL */
 
 .landingPage{
-    margin: 0 7rem;
+    margin-top: 2rem;
 }
 /* LANDING SCREEN */
 
@@ -26,7 +26,7 @@
 .landingScreen{
     display: flex;
     width: 100%;
-    padding-top: 6rem;
+    padding: 6rem 7rem 5rem 6rem;
 }
 
 .landingScreenText{
@@ -57,8 +57,12 @@
 
 /* JSDOC Showcase bloc */
 
+.jsdocShowcaseBloc{
+    background-color: white;
+    padding: 2rem 6rem;
+}
+
 .jsdocShowcaseBloc h1 {
-    color: white;
     text-align: left;
 }
 
@@ -67,7 +71,6 @@
 }
 
 .jsdocShowcaseBloc p {
-    color: white;
     opacity: .5;
     margin-left: 1rem;
 }
@@ -106,6 +109,7 @@
     display: flex;
     align-items: center;
     flex-direction: column;
+    padding-top: 4rem
 }
 
 .feedback h1{

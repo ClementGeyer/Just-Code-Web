@@ -1,5 +1,5 @@
 .dashboard{
-    padding-top: 5rem;
+    padding-top: 10rem;
 }
 
 .dashboard h1{
@@ -35,4 +35,11 @@
     justify-content: center;
     align-items: center;
     margin-top: 7rem;
+}
+
+@media screen and (max-width: 500px) {
+    .dashboard p{
+        margin-top: 1rem;
+        font-size: 1rem;
+    }
 }

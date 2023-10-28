@@ -25,16 +25,12 @@ h1{
 }
 
 .pricingCards .freePlan{
-    width: 40%;
-    height: 28rem;
     margin-top: 4rem;
     border-radius: 1rem;
     border: 1px solid grey;
     padding: 0 2.5rem;
 }
 .pricingCards .payedPlan{
-    width: 46%;
-    height: 35rem;
     margin-top: 4rem;
     border-radius: 1rem;
     border: 2px solid var(--blue);
@@ -45,7 +41,7 @@ h1{
 .pricingCards h2{
     color: white;
     margin-top: 2rem;
-    font-size: var(--fontSizeLg);
+    font-size: var(--fontSizeMd);
     font-weight: 600;
 }
 
@@ -58,7 +54,7 @@ h1{
 .pricingCards li{
     color: white;
     list-style-type: circle;
-    font-size: 1.25rem;
+    font-size: 1rem;
 }
 
 .pricingCards .buttonWrap{
@@ -66,16 +62,6 @@ h1{
   justify-content: center;
   align-items: center;
   margin-top: 7%;
-}
-
-.pricing .button{
-  background-color: var(--blue);
-  color: white;
-  width: 15rem;
-  height: 4rem;
-  border-radius: .5rem;
-  font-size: 1.5rem;
-  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
 }
 
 .pricingCards li{
@@ -101,10 +87,17 @@ h1{
   font-size: var(--fontSizeSm);
   text-align: center;
   margin: 0 1.5rem;
+  align-self: center;
 }
 
 .opac{
   opacity: .5;
+}
+
+.button{
+  height: 3.5rem !important;
+  font-size: var(--fontSizeSm) !important;
+  margin: 3rem !important;
 }
 
 /* The switch - the box around the slider */
@@ -169,3 +162,50 @@ h1{
   .slider.round:before {
     border-radius: 50%;
   }
+
+  @media screen and (max-width: 500px){
+    .pricingCards{
+      width: 80%;
+      flex-direction: column
+    }
+
+    .pricingCards h2{
+      font-size: 1.25rem;
+    }
+
+    .pricingCards li{
+      font-size: .75rem;
+    }
+
+    .pricing .button{
+      height: 3.25rem;
+    }
+
+    .pricingCards .freePlan{
+      height: auto;
+      width: 100%;
+    }
+
+    .pricingCards .payedPlan{
+      height: auto;
+      width: 100%;
+    }
+
+    .pricingCards h3{
+      margin-top: 1rem;
+    }
+
+    .pricingCards h3 span{
+      font-size: .75rem;
+    }
+
+    .pricingCards .buttonWrap{
+      margin: 0;
+    }
+
+    .button{
+      height: 3rem !important;
+      font-size: .75rem !important;
+      margin: 3rem !important;
+    }
+}

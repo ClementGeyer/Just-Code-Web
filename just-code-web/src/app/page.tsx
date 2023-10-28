@@ -39,7 +39,7 @@ export default function Home() {
                       <li>Accurate comments</li>
                       <li>Generate JSDoc documentation website</li>
                   </ul>
-                  <button>Download</button>
+                  <button className='button'>Download</button>
               </div>
 
             <div className='videoBloc mainvideo'>
@@ -83,7 +83,7 @@ export default function Home() {
               <form className="form" onSubmit={handleFeedbackSubmit}>
                 <InputBar id="name" placeholder="Enter your name, e.g. Michael Scott" label="Name" />
                 <InputBar id="text" placeholder="Feedback text..." label="Feedback" />
-                <input type="submit" title="Send" className="feedback-submit" value="Send" disabled={thanksReport}/>
+                <input type="submit" title="Send" className="button" value="Send" disabled={thanksReport}/>
               </form>
           </div>
       </div>

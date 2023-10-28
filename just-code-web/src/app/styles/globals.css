@@ -90,3 +90,14 @@ button:active{
 *::after {
   box-sizing: border-box;
 }
+
+@media screen and (max-width: 500px) {
+  body{
+    font-size: var(--fontSizeSm);
+    line-height: var(--lineHeightSm);
+  }
+
+  h1{
+    font-size: var(--fontSizeMd);
+  }
+}

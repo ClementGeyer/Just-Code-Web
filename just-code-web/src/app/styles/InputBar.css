@@ -72,3 +72,21 @@
     max-width: 80%;
     width: 60%;
 }
+
+@media screen and (max-width: 500px){
+    .Input-text{
+        line-height: .5rem;
+        font-size: 1.25rem;
+    }
+
+    .Input-text:not(:placeholder-shown) + .Input-label,
+    .Input-text:focus:not(:placeholder-shown) + .Input-label {
+        transform:
+        translate3d(0, -1rem, 0)
+        scale(var(--labelScaleFactor));
+    }
+
+    .Input-label{
+        font-size: 1.25rem;
+    }
+}

@@ -1,5 +1,6 @@
 import AuthProvider from './context/AuthProvider'
 import NavBar from './components/NavBar'
+import { Analytics } from '@vercel/analytics/react';
 
 export const metadata = {
   title: 'JustCode',
@@ -33,6 +34,7 @@ export default function RootLayout({
         <AuthProvider>
           <NavBar/>
           {children}
+          <Analytics />
         </AuthProvider>
       </body>
     </html>

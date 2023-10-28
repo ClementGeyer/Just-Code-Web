@@ -67,3 +67,38 @@
     border-radius: .5rem;
     cursor: pointer;
 }
+
+@media screen and (max-width: 500px) {
+    .navbar{
+        padding: 1rem 0;
+    }
+
+    .navbarElements{
+        margin-right: 1rem;
+    }
+
+    .navbarElements p{
+        margin: 0 .5rem;
+    }
+
+    .navbarLogo{
+        height: 4rem;
+        width: auto;
+        margin-left: 1rem;
+    }
+
+    .loginGithub{
+        height: 1rem;
+        padding: 2rem;
+        width: 28%;
+        margin-left: 1rem;
+    }
+
+    .loginGithub p{
+        opacity: 0;
+    }
+
+    .gitHubLogo{
+        height: 2rem;
+    }
+}

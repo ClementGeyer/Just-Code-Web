@@ -4,11 +4,11 @@ import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
 import './styles/globals.css'
 import './styles/LandingPage.css'
-import MainDemo from "./videos/main_demo.mp4";
-import JSDocDemo from "./videos/jsdoc_demo.mp4";
+import {Cloudinary} from "@cloudinary/url-gen";
 
 export default function Home() {
   
+  const cld = new Cloudinary({cloud: {cloudName: 'dmrglssqn'}});
   const [thanksReport, setThanksReport] = useState(false);
 
   const handleFeedbackSubmit = async(event: any) => {
@@ -41,12 +41,16 @@ export default function Home() {
                   </ul>
                   <button className='button'>Download</button>
               </div>
-
-            <div className='videoBloc mainvideo'>
-                <video autoPlay loop muted className='videos'>
-                    <source src={MainDemo} type="video/mp4" />
-                </video>
-            </div>
+              <div className='videoBloc mainvideo'>
+                <video
+                  src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/rxv9ygvqxnxlvejggt6f"
+                  className='videos'
+                  autoPlay
+                  muted
+                  controls={false}
+                  loop
+                ></video>
+              </div>
           </div>
 
           <div className="jsdocShowcaseBloc">
@@ -57,16 +61,26 @@ export default function Home() {
                       <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
                   </div>
                   <div className='videoBloc'>
-                <video autoPlay loop muted className='videos'>
-                    <source src={JSDocDemo} type="video/mp4" />
-                </video>
-            </div>
+                    <video
+                    src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/ioqkcdxzez99aybtqhsc"
+                    className='videos'
+                    autoPlay
+                    muted
+                    controls={false}
+                    loop
+                  ></video>
+                </div>
               </div>
               <div className="bloc">
                     <div className='videoBloc'>
-                        <video autoPlay loop muted className='videos'>
-                            <source src={MainDemo} type="video/mp4" />
-                        </video>
+                    <video
+                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/lbi9vqaawslggmgtsgvb"
+                      className='videos'
+                      autoPlay
+                      muted
+                      controls={false}
+                      loop
+                    ></video>
                     </div>
                   <div className="blocText blocText-reverse">
                       <h1 className="h1-reverse">Gain efficiency without giving up on documentation</h1>

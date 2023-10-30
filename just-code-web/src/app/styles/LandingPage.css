@@ -173,7 +173,6 @@
   }
 
   .mainvideo{
-    padding: 1rem;
     height: 30%;
     border: 4px solid;
     border-color: var(--blue) white white var(--blue);

@@ -21,8 +21,8 @@ export default function Pricing() {
     }
 
     const handleCheckoutSubmit = async() => {
-        if (status === "authenticated") {
-            await createCheckoutSession(isYearly, data.user?.email).then(response => {
+        if (status === "authenticated" && data.user?.email) {
+            await createCheckoutSession(isYearly, data.user.email).then(response => {
                 if(response) {
                     window.location.href = response
                 }

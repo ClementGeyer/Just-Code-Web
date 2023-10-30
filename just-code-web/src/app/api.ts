@@ -20,7 +20,7 @@ export async function sendFeedback(name: String, feedback: String){
   }
 }
 
-export async function createCheckoutSession(yearly: Boolean, user_email: User){
+export async function createCheckoutSession(yearly: Boolean, user_email: String){
   try{
     const {data} = await axios.post( apiUrl + "/create-checkout-session", { yearly: yearly, user_email: user_email   })
     return data;

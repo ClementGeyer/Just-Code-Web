@@ -4,11 +4,9 @@ import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
 import './styles/globals.css'
 import './styles/LandingPage.css'
-import {Cloudinary} from "@cloudinary/url-gen";
 
 export default function Home() {
   
-  const cld = new Cloudinary({cloud: {cloudName: 'dmrglssqn'}});
   const [thanksReport, setThanksReport] = useState(false);
 
   const handleFeedbackSubmit = async(event: any) => {

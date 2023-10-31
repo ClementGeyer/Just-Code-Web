@@ -78,7 +78,7 @@ export default function Pricing() {
 
                     <div className='buttonWrap'>
                         <form onSubmit={handleCheckoutSubmit} method="POST">
-                            <button type="submit" id="checkout-button" className='button blue'>Buy plan</button>
+                            <button type="submit" id="checkout-button" className={status !== 'authenticated' ? 'button disabled'  : 'button blue'} disabled={status !== 'authenticated'}>Buy plan</button>
                         </form>
                     </div>
                 </div>

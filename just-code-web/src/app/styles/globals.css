@@ -87,9 +87,14 @@ button{
   background-color: var(--red);
 }
 
-button:hover {
+.button.disabled{
+  opacity: .5;
+}
+
+button:not(.disabled):hover {
   transform: scale(0.95);
 }
+
 
 button:active{
   transition: none;

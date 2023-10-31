@@ -9,6 +9,7 @@ export const options: NextAuthOptions = {
             clientSecret: process.env.GITHUB_SECRET as string,
         })
     ],
+    secret: 'IamVeryHandsome' 
 }
 
 export default NextAuth(options);

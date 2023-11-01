@@ -27,7 +27,12 @@ export default async function Dashboard() {
       else {
         endDate.setFullYear(lastPayment.getFullYear() + 1)
       }
-      return endDate.toLocaleDateString()
+      return endDate.toLocaleDateString("en-EN", {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+      })
     }
     
     if (session && session.user && session.user.email) {
@@ -51,7 +56,12 @@ export default async function Dashboard() {
           }
           {
             (daysLeft > 0 && !user.premium) && <div>
-              <p>Free trial start date : {freeTrialStartDate.toLocaleDateString()}</p>
+              <p>Free trial start date : {freeTrialStartDate.toLocaleDateString("en-EN", {
+                  weekday: 'long',
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric',
+                })}</p>
               <p>{daysLeft} days left</p>
             </div>
           }

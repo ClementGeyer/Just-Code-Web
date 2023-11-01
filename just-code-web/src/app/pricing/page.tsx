@@ -24,17 +24,17 @@ export default function Pricing() {
     const handleCheckoutSubmit = async() => {
         if (status === "authenticated" && data.user?.email) {
             console.log('test')
-            // await createCheckoutSession(isYearly, data.user.email).then(response => {
-            //     if(response) {
-            //         window.location.href = response
-            //     }
-            // })
-            // .catch((error) => {
-            //     console.log(error);
-            // });
+            await createCheckoutSession(isYearly, data.user.email).then(response => {
+                if(response) {
+                    window.location.href = response
+                }
+            })
+            .catch((error) => {
+                console.log(error);
+            });
         } else {
             console.log('signin')
-            //signIn("github")
+            signIn("github")
         }
     }
 

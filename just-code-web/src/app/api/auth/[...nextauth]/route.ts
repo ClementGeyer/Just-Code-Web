@@ -1,15 +1,6 @@
-import NextAuth, { NextAuthOptions } from 'next-auth'
-import GitHubProvider from 'next-auth/providers/github'
+import NextAuth from 'next-auth'
+import { options } from './options'
 
-export const authOptions: NextAuthOptions = {
-    providers: [
-        GitHubProvider({
-            clientId: process.env.GITHUB_ID as string,
-            clientSecret: process.env.GITHUB_SECRET as string,
-        })
-    ],
-}
-
-export const handler = NextAuth(authOptions)
+const handler = NextAuth(options)
 
 export { handler as GET, handler as POST }

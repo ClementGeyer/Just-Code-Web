@@ -11,6 +11,7 @@ export default function Pricing() {
     const [isYearly, setIsYearly] = useState(false)
 
     const { status, data } = useSession()
+    console.log(status)
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
@@ -22,14 +23,15 @@ export default function Pricing() {
 
     const handleCheckoutSubmit = async() => {
         if (status === "authenticated" && data.user?.email) {
-            await createCheckoutSession(isYearly, data.user.email).then(response => {
-                if(response) {
-                    window.location.href = response
-                }
-            })
-            .catch((error) => {
-                console.log(error);
-            });
+            console.log('test')
+            // await createCheckoutSession(isYearly, data.user.email).then(response => {
+            //     if(response) {
+            //         window.location.href = response
+            //     }
+            // })
+            // .catch((error) => {
+            //     console.log(error);
+            // });
         } else {
             signIn("github")
         }

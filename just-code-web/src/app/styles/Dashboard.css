@@ -16,7 +16,7 @@
     margin-top: 15rem;
 }
 
-.button{
+.dashboard .button{
     width: 20%;
     height: 5rem;
     margin: auto;
@@ -26,11 +26,11 @@
     font-weight: 600;
 }
 
-.button.blue{
+.dashboard .button.blue{
     background-color: var(--blue);
 }
 
-.buttonWrap{
+.dashboard .buttonWrap{
     display: flex;
     justify-content: center;
     align-items: center;

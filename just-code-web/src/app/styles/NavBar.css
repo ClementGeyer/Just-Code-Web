@@ -71,6 +71,10 @@
     cursor: pointer;
 }
 
+.colored{
+    color: var(--blue) !important;
+}
+
 @media screen and (max-width: 500px) {
     .navbar{
         padding: 1rem 0;

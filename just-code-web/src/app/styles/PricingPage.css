@@ -1,4 +1,4 @@
-h1{
+.pricing h1{
     color: white;
     text-align: center;
     padding-top: 9rem;
@@ -94,7 +94,7 @@ h1{
   opacity: .5;
 }
 
-.button{
+.pricingCards .button{
   height: 3.5rem !important;
   font-size: var(--fontSizeSm) !important;
   margin: 3rem !important;
@@ -203,7 +203,7 @@ h1{
       margin: 0;
     }
 
-    .button{
+    .pricing .button{
       height: 3rem !important;
       font-size: .75rem !important;
       margin: 3rem !important;

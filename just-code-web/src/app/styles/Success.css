@@ -9,7 +9,7 @@
     background-color: rgba(0, 0, 0, 0.5);
 }
 
-.button{
+.paymentSuccess .button{
     width: 40%;
     height: 5rem;
     margin: auto;

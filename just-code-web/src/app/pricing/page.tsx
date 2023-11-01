@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import '../styles/PricingPage.css'
 import '../styles/globals.css'
-import { createCheckoutSession } from '../api';
+import { createCheckoutSession, findOrCreateUser } from '../api';
 import { useSession } from 'next-auth/react';
 import { signIn } from 'next-auth/react';
 
@@ -11,7 +11,6 @@ export default function Pricing() {
     const [isYearly, setIsYearly] = useState(false)
 
     const { status, data } = useSession()
-    console.log(status)
 
     function switchPlans(isChecked: boolean) {
         if(isChecked){
@@ -23,7 +22,6 @@ export default function Pricing() {
 
     const handleCheckoutSubmit = () => {
         if (status === "authenticated" && data.user?.email) {
-            console.log('test')
             createCheckoutSession(isYearly, data.user.email).then(response => {
                 if(response) {
                     window.location.href = response
@@ -39,7 +37,7 @@ export default function Pricing() {
     }
 
     return(
-        <div className='pricing'>          
+        <div className='pricing'> 
             <h1>Our pricing plans!</h1>
 
             <div className="switchWrap">
@@ -78,7 +76,7 @@ export default function Pricing() {
                     </ul>
 
                     <div className='buttonWrap'>
-                        <button type="submit" onClick={handleCheckoutSubmit} id="checkout-button" className={status !== 'authenticated' ? 'button disabled'  : 'button blue'} disabled={status !== 'authenticated'}>Buy plan</button>
+                        <button type="submit" onClick={handleCheckoutSubmit} id="checkout-button" className='button blue'>Buy plan</button>
                     </div>
                 </div>
             </div>

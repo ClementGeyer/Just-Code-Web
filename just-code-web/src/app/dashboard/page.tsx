@@ -1,14 +1,13 @@
-import { options } from "../api/auth/[...nextauth]/options";
-import { getServerSession } from "next-auth/next"
 import { findOrCreateUser } from "../api";
 import '../styles/Dashboard.css'
 import '../styles/globals.css'
 import ActivateFreeTrialButton from "../components/ActivateFreeTrialButton";
 import CancelSubscriptionButton from "../components/CancelSubscriptionButton";
+import { useSession } from "next-auth/react";
 
 export default async function Dashboard() {
 
-    const session = await getServerSession(options)
+    const {data : session} = useSession()
 
     function freeTrialsDaysLeft(startDate: Date) {
       const currentDate = new Date();

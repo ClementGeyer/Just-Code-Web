@@ -18,9 +18,12 @@
 }
 
 .navbarElements p{
-    display: flex;
-    margin: 0 4.5rem;
+    display: flex; 
     color: white;
+}
+
+.navbar a{
+    margin: 0 4.5rem;
 }
 
 .navbarElements .pLinksHover:hover{

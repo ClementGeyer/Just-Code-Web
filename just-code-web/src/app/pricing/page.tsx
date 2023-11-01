@@ -33,7 +33,8 @@ export default function Pricing() {
             //     console.log(error);
             // });
         } else {
-            signIn("github")
+            console.log('signin')
+            //signIn("github")
         }
     }
 
@@ -61,9 +62,7 @@ export default function Pricing() {
                         <li>GitHub issues support</li>
                     </ul>
                     <div className='buttonWrap'>
-                        <form onSubmit={handleCheckoutSubmit} method="POST">
-                            <button className='button grey'>Get extension</button>
-                        </form>
+                        <button className='button grey'>Get extension</button>
                     </div>
                 </div>
                 
@@ -79,9 +78,7 @@ export default function Pricing() {
                     </ul>
 
                     <div className='buttonWrap'>
-                        <form onSubmit={handleCheckoutSubmit} method="POST">
-                            <button type="submit" id="checkout-button" className={status !== 'authenticated' ? 'button disabled'  : 'button blue'} disabled={status !== 'authenticated'}>Buy plan</button>
-                        </form>
+                        <button type="submit" onClick={handleCheckoutSubmit} id="checkout-button" className={status !== 'authenticated' ? 'button disabled'  : 'button blue'} disabled={status !== 'authenticated'}>Buy plan</button>
                     </div>
                 </div>
             </div>

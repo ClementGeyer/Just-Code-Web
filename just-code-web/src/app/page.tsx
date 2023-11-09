@@ -8,6 +8,7 @@ import './styles/LandingPage.css'
 export default function Home() {
   
   const [thanksReport, setThanksReport] = useState(false);
+  const [premiumExplanation, setPremiumExplanation] = useState(false)
 
   const handleFeedbackSubmit = async(event: any) => {
     event.preventDefault()
@@ -40,7 +41,7 @@ export default function Home() {
                   <button className='button'>Download</button>
               </div>
               <div className='videoBloc mainvideo'>
-                <video
+              <video
                   src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/rxv9ygvqxnxlvejggt6f"
                   className='videos'
                   autoPlay
@@ -52,41 +53,79 @@ export default function Home() {
           </div>
 
           <div className="jsdocShowcaseBloc">
-            <h1 className='jsdocShowcaseTitle'>Features</h1>
-              <div className="bloc">
-                  <div className="blocText">
-                      <h1>JSDoc compatible comments</h1>
-                      <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
-                  </div>
-                  <div className='videoBloc'>
-                    <video
-                    src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/ioqkcdxzez99aybtqhsc"
-                    className='videos'
-                    autoPlay
-                    muted
-                    controls={false}
-                    loop
-                  ></video>
-                </div>
-              </div>
-              <div className="bloc">
+            <div className='exp-button-wrap'>
+              <button className={premiumExplanation ? 'exp-button ' : 'exp-button selected'} onClick={() => setPremiumExplanation(false)}>Basic</button>
+              <button className={premiumExplanation ? 'exp-button selected' : 'exp-button'} onClick={() => setPremiumExplanation(true)}>Premium</button>
+            </div>
+            <h1 className='jsdocShowcaseTitle'>How does it works?</h1>
+            {
+              premiumExplanation && 
+                <><div className="bloc">
+                    <div className="blocText">
+                        <h2>Step 1: What is handled?</h2>
+                        <p>JustCode docstring auto-comment function will describe your JS functions such as function expressions, arrow functions and regular functions.</p>
+                    </div>
                     <div className='videoBloc'>
-                    <video
-                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/lbi9vqaawslggmgtsgvb"
+                      <img
+                      src="https://res.cloudinary.com/dmrglssqn/image/upload/f_auto,q_auto/upnizmta2txlnljhzscp"
+                      className='images'
+                    ></img>
+                  </div>
+                </div>
+                <div className="bloc">
+                      <div className='videoBloc'>
+                      <video
+                        src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/oxa3oz6clizepxcgsjtp"
+                        className='videos'
+                        autoPlay
+                        muted
+                        controls={false}
+                        loop
+                      ></video>
+                      </div>
+                    <div className="blocText">
+                        <h2>Step 2: Generate the comments</h2>
+                        <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
+                    </div>
+                </div>
+                <div className="bloc">
+                    <div className="blocText">
+                        <h2>Step 3: Generate website documentation</h2>
+                        <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
+                    </div>
+                    <div className='videoBloc'>
+                      <video
+                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/ioqkcdxzez99aybtqhsc"
                       className='videos'
                       autoPlay
                       muted
                       controls={false}
                       loop
                     ></video>
-                    </div>
-                  <div className="blocText blocText-reverse">
-                      <h1 className="h1-reverse">Gain efficiency without giving up on documentation</h1>
-                      <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
                   </div>
-              </div>
-          </div>
+                </div></>
+            } 
 
+            {
+              !premiumExplanation && 
+                <><div className="bloc">
+                    <div className="blocText">
+                        <h2>Single line comment</h2>
+                        <p>To use the single line comment, you just need to begin typing a comment like so : "// " and JustCode will automatically suggest you a comment based on the following line.</p>
+                    </div>
+                    <div className='videoBloc'>
+                      <video
+                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/qrx6wfo6drp2ycceccmb"
+                      className='videos'
+                      autoPlay
+                      muted
+                      controls={false}
+                      loop
+                    ></video>
+                  </div>
+                </div></>
+            } 
+          </div>
 
           <div className="feedback">
               <h1>Send a feedback</h1>

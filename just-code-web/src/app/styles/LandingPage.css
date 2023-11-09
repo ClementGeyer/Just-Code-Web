@@ -44,7 +44,7 @@
 
 .jsdocShowcaseBloc{
     background-color: white;
-    padding: 2rem 6rem;
+    padding: 2rem 8rem;
 }
 
 .jsdocShowcaseTitle{
@@ -54,10 +54,13 @@
 
 .jsdocShowcaseBloc h1 {
     text-align: center;
+    color: var(--blue)
 }
 
-.h1-reverse{
-    text-align: right !important;
+.jsdocShowcaseBloc h2{
+    text-align: center;
+    font-size: var(--fontSizeLg);
+    color: var(--grey)
 }
 
 .jsdocShowcaseBloc p {
@@ -69,8 +72,11 @@
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    align-items: start;
-    margin: 10rem 0;
+    align-items: center;
+}
+
+.bloc:last-child{
+    margin-bottom: 4rem;
 }
 
 .blocText{
@@ -78,22 +84,59 @@
     width: 40%;
 }
 
-.blocText-reverse{
-    text-align: right;
-}
-
-.blocText-reverse p{
-    margin-right: 1.5rem;
+.blocText p{
+    text-align: center;
+    margin-top: 2rem;
 }
 
 .blocVideo{
     width: 60%
 }
 
-/* temporaire */
+.images{
+    width: 45rem;
+  }
 
-.blocVideo p {
-    text-align: center;
+  .videos{
+    width: 55rem;
+  }
+
+  .videoBloc{
+    display: flex;
+    justify-content: right;
+    align-items: baseline;
+    margin-top: 4rem;
+    border: 4px solid;
+    border-color: var(--blue) var(--grey) var(--grey) var(--blue);
+  }
+
+  .mainvideo{
+    height: 30%;
+    border: 4px solid;
+    border-color: var(--blue) white white var(--blue);
+    margin-top: 8rem;
+    background-color: #1F1F1F;
+}
+
+.exp-button{
+    padding: 1rem;
+    border: 1px solid var(--grey);
+    width: 14rem;
+    margin: 0 1rem;
+    height: 5rem;
+    border-radius: .5rem;
+    color: var(--blue);
+}
+
+.exp-button.selected{
+    background-color: var(--grey);
+    color: white !important;
+}
+
+.exp-button-wrap{
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0
 }
 
 /* FEEDBACK */
@@ -153,27 +196,6 @@
     font-size: 1.5rem;
     color: rgb(74, 209, 74) !important
   }
-
-  .videos{
-    width: 60rem;
-  }
-
-  .videoBloc{
-    display: flex;
-    justify-content: right;
-    align-items: baseline;
-    margin-top: 4rem;
-    border: 4px solid;
-    border-color: var(--blue) var(--grey) var(--grey) var(--blue);
-  }
-
-  .mainvideo{
-    height: 30%;
-    border: 4px solid;
-    border-color: var(--blue) white white var(--blue);
-    margin-top: 8rem;
-    background-color: #1F1F1F;
-}
 
 @media screen and (max-width: 500px) {
     .landingScreen{

@@ -111,7 +111,7 @@ export default function Home() {
                 <><div className="bloc">
                     <div className="blocText">
                         <h2>Single line comment</h2>
-                        <p>To use the single line comment, you just need to begin typing a comment like so : "// " and JustCode will automatically suggest you a comment based on the following line.</p>
+                        <p>To use the single line comment, you just need to begin typing a comment like shown in the video and JustCode will automatically suggest you a comment based on the following line.</p>
                     </div>
                     <div className='videoBloc'>
                       <video

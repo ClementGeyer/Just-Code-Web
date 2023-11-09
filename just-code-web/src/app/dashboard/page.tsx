@@ -65,7 +65,6 @@ export default async function Dashboard() {
               <p>{daysLeft} days left</p>
             </div>
           }
-          <p className="stats">Statistics will come soon...</p>
           {
             user.subscriptionStatus === "paid" && <CancelSubscriptionButton sessionUser={user}/>
           }

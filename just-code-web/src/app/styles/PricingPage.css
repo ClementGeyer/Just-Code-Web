@@ -7,9 +7,9 @@
 .pricingCards{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     margin: auto;
-    width: 50%;
+    width: 57vw;
     align-items: center;
 }
 

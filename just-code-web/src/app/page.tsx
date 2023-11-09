@@ -57,7 +57,7 @@ export default function Home() {
               <button className={premiumExplanation ? 'exp-button ' : 'exp-button selected'} onClick={() => setPremiumExplanation(false)}>Basic</button>
               <button className={premiumExplanation ? 'exp-button selected' : 'exp-button'} onClick={() => setPremiumExplanation(true)}>Premium</button>
             </div>
-            <h1 className='jsdocShowcaseTitle'>How does it works?</h1>
+            <h1 className='jsdocShowcaseTitle'>How It Works?</h1>
             {
               premiumExplanation && 
                 <><div className="bloc">

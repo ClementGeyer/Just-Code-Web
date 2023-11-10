@@ -51,7 +51,7 @@ export default async function Dashboard() {
             (user.premium && user.subscriptionStatus !== null) && <p>{ user.subscriptionStatus === "paid" ? "Next payment: " : "Premium canceled, access available until :" } {user.subscriptionPlan === "monthly" ? calculatePremiumLimitDate(new Date(user.lastPaymentDate), true) : calculatePremiumLimitDate(new Date(user.lastPaymentDate), false)}</p>
           }
           {
-            daysLeft > 0 && <div>
+            (daysLeft > 0 && user.subscriptionStatus === null ) && <div>
               <p>Free trial start date : {freeTrialStartDate.toLocaleDateString("en-EN", {
                   weekday: 'long',
                   year: 'numeric',

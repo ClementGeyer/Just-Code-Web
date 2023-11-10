@@ -48,10 +48,10 @@ export default async function Dashboard() {
           <h1>Hello {user.name} !</h1>
           <p>Your plan: {user.premium ? "Premium" : "Free"}</p>
           {
-            user.premium && <p>{ user.subscriptionStatus === "paid" ? "Next payment: " : "Premium canceled, access available until :" } {user.subscriptionPlan === "monthly" ? calculatePremiumLimitDate(new Date(user.lastPaymentDate), true) : calculatePremiumLimitDate(new Date(user.lastPaymentDate), false)}</p>
+            (user.premium && user.subscriptionStatus !== null) && <p>{ user.subscriptionStatus === "paid" ? "Next payment: " : "Premium canceled, access available until :" } {user.subscriptionPlan === "monthly" ? calculatePremiumLimitDate(new Date(user.lastPaymentDate), true) : calculatePremiumLimitDate(new Date(user.lastPaymentDate), false)}</p>
           }
           {
-            (daysLeft > 0 && !user.premium) && <div>
+            daysLeft > 0 && <div>
               <p>Free trial start date : {freeTrialStartDate.toLocaleDateString("en-EN", {
                   weekday: 'long',
                   year: 'numeric',

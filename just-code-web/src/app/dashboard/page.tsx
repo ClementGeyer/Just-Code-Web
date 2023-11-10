@@ -3,7 +3,6 @@ import { getServerSession } from "next-auth/next"
 import { findOrCreateUser } from "../api";
 import '../styles/Dashboard.css'
 import '../styles/globals.css'
-import ActivateFreeTrialButton from "../components/ActivateFreeTrialButton";
 import CancelSubscriptionButton from "../components/CancelSubscriptionButton";
 
 export default async function Dashboard() {
@@ -50,9 +49,6 @@ export default async function Dashboard() {
           <p>Your plan: {user.premium ? "Premium" : "Free"}</p>
           {
             user.premium && <p>{ user.subscriptionStatus === "paid" ? "Next payment: " : "Premium canceled, access available until :" } {user.subscriptionPlan === "monthly" ? calculatePremiumLimitDate(new Date(user.lastPaymentDate), true) : calculatePremiumLimitDate(new Date(user.lastPaymentDate), false)}</p>
-          }
-          {
-            (user.freeTrial === null && !user.premium) && <ActivateFreeTrialButton sessionUser={user}/>
           }
           {
             (daysLeft > 0 && !user.premium) && <div>

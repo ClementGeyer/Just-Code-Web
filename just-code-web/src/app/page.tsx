@@ -31,14 +31,14 @@ export default function Home() {
       <div className="landingPage">
           <div className='landingScreen'>
               <div className='landingScreenText'>
-                  <h1>Spend Less Time Commenting, More Time Innovating</h1>
+                  <h1>Spend Less Time Commenting, <span>More Time Innovating</span></h1>
                   <p>Simplify Your Workflow, let AI Handle Your Comments</p>
                   <ul>
                       <li>Boost Your Efficiency</li>
                       <li>Accurate comments</li>
                       <li>Generate JSDoc documentation website</li>
                   </ul>
-                  <button className='button'>Download</button>
+                  <button className='button main'>Get started for free</button>
               </div>
               <div className='videoBloc mainvideo'>
               <video

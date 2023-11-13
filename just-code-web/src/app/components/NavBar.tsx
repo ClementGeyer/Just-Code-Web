@@ -30,7 +30,7 @@ export default function NavBar() {
                     </>
                 ) : status === "loading" ? (
                     <>
-                        <p>Loading...</p>
+                        <div className="lds-ring"><div></div><div></div><div></div><div></div></div>
                     </>
                 )
                 : (

@@ -38,7 +38,7 @@ export default function Home() {
                       <li>Accurate comments</li>
                       <li>Generate JSDoc documentation website</li>
                   </ul>
-                  <button className='button main'>Get started for free</button>
+                  <button className='button main' onClick={() => window.location.href = "https://marketplace.visualstudio.com/items?itemName=CGEDev.justcodeai"}>Get started for free</button>
               </div>
               <div className='videoBloc mainvideo'>
               <video

@@ -60,7 +60,7 @@ export default function Pricing() {
                         <li>GitHub issues support</li>
                     </ul>
                     <div className='buttonWrap'>
-                        <button className='button grey'>Get extension</button>
+                        <button className='button grey' onClick={() => window.location.href = "https://marketplace.visualstudio.com/items?itemName=CGEDev.justcodeai"}>Get extension</button>
                     </div>
                 </div>
                 

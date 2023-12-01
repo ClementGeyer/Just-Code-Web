@@ -111,7 +111,7 @@
     }
   }
 
-@media screen and (min-width: 760px) and (max-width: 1450px) {
+@media screen and (min-width: 767px) and (max-width: 1450px) {
    .navbar{
         padding: 1rem 3rem;
    } 
@@ -133,13 +133,17 @@
     }
 }
 
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 766px) {
     .navbar{
         padding: 1rem 0;
     }
 
     .navbarElements{
         margin-right: 1rem;
+    }
+
+    .navbarElements a{
+        margin: 0 5px;
     }
 
     .navbarElements p{
@@ -155,12 +159,11 @@
     .loginGithub{
         height: 1rem;
         padding: 2rem;
-        width: 28%;
         margin-left: 1rem;
     }
 
     .loginGithub p{
-        opacity: 0;
+        display: none;
     }
 
     .gitHubLogo{

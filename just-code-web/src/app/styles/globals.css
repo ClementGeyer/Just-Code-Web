@@ -108,7 +108,7 @@ button:active{
   box-sizing: border-box;
 }
 
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 766px) {
   body{
     font-size: var(--fontSizeSm);
     line-height: var(--lineHeightSm);

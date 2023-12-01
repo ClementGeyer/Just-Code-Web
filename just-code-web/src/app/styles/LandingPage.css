@@ -206,6 +206,50 @@
     color: rgb(74, 209, 74) !important
   }
 
+@media screen and (min-width: 1200px) and (max-width: 1360px) {
+    .blocText p {
+        font-size: var(--fontSizeSm);
+    }
+
+    .blocText h2{
+        font-size: var(--fontSizeMd);
+    }
+
+    .jsdocShowcaseBloc h1{
+        font-size: var(--fontSizeXl);
+    }
+
+    .images{
+        width: 35vw;
+    }
+    
+    .videos{
+        width: 40vw;
+    }
+
+    .mainvideo{
+        margin-top: 3rem;
+        width: 60%;
+    }
+
+    .landingScreen{
+        margin: 0;
+        margin-top: 2rem;
+    }
+
+    .landingScreenText h1{
+        font-size: var(--fontSizeLg);
+    }
+
+    .landingScreenText p{
+        font-size: var(--fontSizeSm);
+    }
+
+    .landingScreenText li {
+        font-size: var(--fontSizeSm);
+    }
+}
+
 @media screen and (max-width: 500px) {
     .landingScreen{
         padding: 8rem 2rem 1rem 2rem;

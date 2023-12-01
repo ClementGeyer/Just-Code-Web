@@ -11,6 +11,19 @@ import gitHubLogo from '../images/github-mark-white.png'
 import { faRightFromBracket } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
+/**
+ * @module NavBar
+ * @type {React.FC}
+ * @description This component renders a navigation bar with different links based on the current pathname and user session status. It includes a logo, home link, pricing link, and either a dashboard link and logout button if the user is authenticated, a loading spinner if the user session is loading, or a login with GitHub button if the user is not authenticated.
+ * @requires module:react
+ * @requires module:next/link
+ * @requires module:next/image
+ * @requires module:next-auth/client
+ * @requires module:@fortawesome/react-fontawesome
+ * @requires module:@fortawesome/free-solid-svg-icons
+ * @example
+ * <NavBar />
+ */
 export default function NavBar() {
 
     const { status } = useSession()

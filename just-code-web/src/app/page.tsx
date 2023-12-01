@@ -5,11 +5,27 @@ import { sendFeedback } from './api';
 import './styles/globals.css'
 import './styles/LandingPage.css'
 
+/**
+ * @module Home
+ * @type {React.FC}
+ * @description This component is the home page of the application. It displays a landing screen with a video and some text, a showcase of how the JSDoc commenting feature works, and a feedback form. The user can submit their name and feedback through the form, and a thank you message is displayed upon successful submission.
+ * @requires module:InputBar
+ * @example <Home />
+ */
 export default function Home() {
   
   const [thanksReport, setThanksReport] = useState(false);
   const [premiumExplanation, setPremiumExplanation] = useState(false)
 
+/**
+ * @function
+ * @name handleFeedbackSubmit
+ * @description Handles the submission of feedback form
+ * 
+ * @param {Object} event - The event object
+ * 
+ * @return {void}
+ */
   const handleFeedbackSubmit = async(event: any) => {
     event.preventDefault()
 

@@ -3,8 +3,15 @@ import React, { useState } from 'react';
 import '../styles/Success.css'
 import '../styles/globals.css'
 
+/**
+ * @module Success
+ * @type {React.FC}
+ * @description This component renders a success message for a payment and provides a button to redirect the user to the dashboard page. It includes a checkmark SVG icon to indicate the success of the payment.
+ * @requires module:React
+ * @example <Success />
+ */
 export default async function Success() {
-    
+    // Function to redirect the user to the dashboard page
     const goDashboard = () => {
         window.location.href = "/dashboard";
     };

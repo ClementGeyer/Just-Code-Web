@@ -6,12 +6,31 @@ import { createCheckoutSession, findOrCreateUser } from '../api';
 import { useSession } from 'next-auth/react';
 import { signIn } from 'next-auth/react';
 
+/**
+ * @module Pricing
+ * @type {React.FC}
+ * @description This component renders a pricing page with two plans: a free plan and a premium plan. It allows the user to switch between monthly and yearly billing cycles and handles the submission of the checkout form. If the user is authenticated and has an email, it creates a checkout session and redirects the user to the response URL. If the user is not authenticated, it prompts the user to sign in with GitHub.
+ * 
+ * @requires module:useSession
+ * @requires module:createCheckoutSession
+ * @requires module:signIn
+ * 
+ * @example
+ * <Pricing />
+ */
 export default function Pricing() {
 
     const [isYearly, setIsYearly] = useState(false)
 
     const { status, data } = useSession()
 
+	/**
+	 * @function
+	 * @name switchPlans
+	 * @description Toggles the value of the "isYearly" state based on the value of the "isChecked" parameter.
+	 * 
+	 * @param {boolean} isChecked - The value indicating whether the switch is checked or not.
+	 */
     function switchPlans(isChecked: boolean) {
         if(isChecked){
             setIsYearly(true)
@@ -20,6 +39,11 @@ export default function Pricing() {
         }
     }
 
+	/**
+	 * @function
+	 * @name handleCheckoutSubmit
+	 * @description Handles the submission of the checkout form. If the user is authenticated and has an email, it creates a checkout session and redirects the user to the response URL. If the user is not authenticated, it prompts the user to sign in with GitHub.
+	 */
     const handleCheckoutSubmit = () => {
         if (status === "authenticated" && data.user?.email) {
             createCheckoutSession(isYearly, data.user.email).then(response => {

@@ -3,8 +3,21 @@ import React, { useState } from 'react';
 import '../styles/Cancel.css'
 import '../styles/globals.css'
 
+/**
+ * @module Cancel
+ * @type {React.FC}
+ * @description This component renders a payment error message with a cancel button. When the cancel button is clicked, the user is redirected to the pricing page.
+ * @requires module:React
+ * @example <Cancel />
+ */
 export default async function Cancel() {
 
+	/**
+	 * Redirects the user to the pricing page.
+	 * @function
+	 * @name returnPricing
+	 * @description Redirects the user to the pricing page.
+	 */
     const returnPricing = () => {
         window.location.href = "/pricing"
     };

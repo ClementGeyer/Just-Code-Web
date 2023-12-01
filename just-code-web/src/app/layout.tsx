@@ -8,6 +8,21 @@ export const metadata = {
   description: 'AI generated comments',
 }
 
+/**
+ * @module RootLayout
+ * @type {React.FC}
+ * @description This component is the root layout for the application. It wraps the entire application in an HTML document and includes necessary dependencies and components such as FontAwesome icons, Google Analytics, authentication provider, navigation bar, and analytics.
+ * @requires module:GoogleAnalytics
+ * @requires module:AuthProvider
+ * @requires module:NavBar
+ * @param {Object} props - The component props.
+ * @param {React.ReactNode} props.children - The child components to render.
+ * @returns {JSX.Element} The root layout JSX element.
+ * @example
+ * <RootLayout>
+ *   <App />
+ * </RootLayout>
+ */
 export default function RootLayout({
   children,
 }: {

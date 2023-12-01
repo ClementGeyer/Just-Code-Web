@@ -31,9 +31,9 @@
     color: var(--blue)
 }
 
-.navbarLogo{
-    width: 75px;
-    height: 75px;
+.navbarLogo {
+    width: 5rem;
+    height: auto;
 }
 
 .loginGithub{
@@ -111,6 +111,20 @@
       transform: rotate(360deg);
     }
   }
+
+@media screen and (min-width: 1200px) and (max-width: 1450px) {
+   .navbar{
+        padding: 1rem 3rem;
+   } 
+
+   .navbar a {
+        margin: 0 1.5rem;
+    }
+
+    .navbarElements p{
+        font-size: var(--fontSizeSm);
+    }
+}
 
 @media screen and (max-width: 500px) {
     .navbar{

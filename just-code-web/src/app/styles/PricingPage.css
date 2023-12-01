@@ -163,7 +163,7 @@
     border-radius: 50%;
   }
 
-  @media screen and (min-width: 767px) and (max-width: 1450px) {
+  @media screen and (min-width: 841px) and (max-width: 1450px) {
     .pricing h1{
       font-size: var(--fontSizeLg);
     }
@@ -191,10 +191,11 @@
     }
   }
 
-  @media screen and (max-width: 766px){
+  @media screen and (max-width: 840px){
     .pricingCards{
       width: 80%;
-      flex-direction: column
+      flex-direction: column;
+      justify-content: center;
     }
 
     .pricingCards h2{

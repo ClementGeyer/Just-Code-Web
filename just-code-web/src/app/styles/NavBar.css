@@ -43,7 +43,6 @@
     cursor: pointer;
     align-items: center;
     height: 5rem;
-    width: 45%;
     margin-left: 4rem;
     background-color: black;
     padding: 2rem;
@@ -51,9 +50,9 @@
 }
 
 .loginGithub p{
-    font-size: var(--fontSizeSm) !important;
     margin: 0;
     margin-left: 1rem;
+    font-size: var(--fontSizeSm);
 }
 
 .gitHubLogo{
@@ -123,6 +122,14 @@
 
     .navbarElements p{
         font-size: var(--fontSizeSm);
+    }
+
+    .loginGithub{
+        height: 4.5rem;
+    }
+
+    .loginGithub p{
+        font-size: 1rem;
     }
 }
 

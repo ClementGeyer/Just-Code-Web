@@ -174,14 +174,20 @@
 
     .pricingCards .freePlan{
       padding: 0 1.5rem;
+      margin-top: 1rem;
     }
 
     .pricingCards .payedPlan{
       padding: 1rem 1.5rem;
+      margin-top: 1.5rem;
     }
 
     .pricingCards{
       width: 65%;
+    }
+
+    .switchWrap p{
+      font-size: 1rem;
     }
   }
 

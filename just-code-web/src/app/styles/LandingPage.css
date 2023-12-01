@@ -206,7 +206,7 @@
     color: rgb(74, 209, 74) !important
   }
 
-@media screen and (min-width: 1200px) and (max-width: 1450px) {
+@media screen and (min-width: 760px) and (max-width: 1450px) {
     .blocText p {
         font-size: var(--fontSizeSm);
     }

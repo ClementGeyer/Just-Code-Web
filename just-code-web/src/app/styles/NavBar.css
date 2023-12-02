@@ -111,6 +111,10 @@
     }
   }
 
+  .fawhite{
+    color: #ffffff
+  }
+
 @media screen and (min-width: 767px) and (max-width: 1450px) {
    .navbar{
         padding: 1rem 3rem;

@@ -39,7 +39,7 @@ export default function NavBar() {
                 { status === "authenticated" ? (
                     <>
                         <Link href="/dashboard"><p className={pathname === '/dashboard' ? 'colored' : 'pLinksHover'}>Dashboard</p></Link>
-                        <button className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} style={{color: "#ffffff"}} /></button>
+                        <button className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} className="fawhite" /></button>
                     </>
                 ) : status === "loading" ? (
                     <>

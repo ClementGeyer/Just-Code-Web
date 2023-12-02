@@ -138,6 +138,10 @@
         padding: 1rem 0;
     }
 
+    .navbar a {
+        margin: 0;
+    }
+
     .navbarElements{
         margin-right: 1rem;
     }
@@ -168,5 +172,55 @@
 
     .gitHubLogo{
         height: 2rem;
+    }
+
+    .lds-ring {
+        width: 48px;
+        height: 63px;
+    }
+
+    .lds-ring div {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media screen and (max-width: 475px) {
+
+    .loginGithub{
+        padding: 1.25rem;
+        margin-left: .5rem;
+        border-radius: .5rem;
+    }
+
+    .gitHubLogo{
+        height: 1.5rem;
+    }
+
+    .navbarLogo{
+        height: 3rem;
+    }
+
+    .lds-ring {
+        width: 48px;
+        height: 51px;
+    }
+
+    .lds-ring div {
+        width: 38px;
+        height: 38px;
+    }
+
+    .logout{
+        width: 2rem;
+        height: 2rem;
+        border-radius: .35rem;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .navbarElements p{
+        font-size: 0.75rem;
+        margin: 0;
     }
 }

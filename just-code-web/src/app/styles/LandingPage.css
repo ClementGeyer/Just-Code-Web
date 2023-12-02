@@ -206,7 +206,7 @@
     color: rgb(74, 209, 74) !important
   }
 
-@media screen and (min-width: 767px) and (max-width: 1450px) {
+@media screen and (max-width: 1450px) {
     .blocText p {
         font-size: var(--fontSizeSm);
     }
@@ -228,8 +228,8 @@
     }
 
     .mainvideo{
-        margin-top: 3rem;
         width: 60%;
+        margin: 2rem auto;
     }
 
     .landingScreen{
@@ -250,27 +250,39 @@
     }
 }
 
-@media screen and (max-width: 766px) {
+@media screen and (max-width: 1300px) {
     .landingScreen{
-        padding: 8rem 2rem 1rem 2rem;
+        padding: 6rem 2rem 1rem 2rem;
         flex-direction: column; 
+    }
+
+    .landingScreenText h1{
+        text-align: center;
+    }
+
+    .landingScreenText p{
+        text-align: center;
+        width: auto;
+    }
+
+    .landingScreenText ul{
+        margin-bottom: 1.5rem;
+    }
+
+    .landingScreenText li{
+        font-size: .75rem;
     }
 
     .landingScreenText{
         width: auto;
     }
 
-    .landingScreenText li{
-        font-size: 1rem;
+    .jsdocShowcaseBloc{
+        padding: 2rem;
     }
 
     .landingScreenText button{
-        margin: 4rem;
-        margin-bottom: 0;
-    }
-
-    .mainvideo{
-        margin: 3rem 0;
+        margin: 0;
     }
 
     .landingScreenText p{
@@ -287,7 +299,7 @@
     }
 
     .bloc:last-child{
-        flex-direction: column-reverse;
+        flex-direction: column;
     }
 
     .blocText-reverse{
@@ -296,6 +308,10 @@
 
     .blocText{
         width: auto;
+    }
+
+    .bloc:nth-child(2n){
+        flex-direction: column-reverse;
     }
 
     .blocText p{
@@ -317,5 +333,106 @@
 
     .feedback .form input{
         margin: 1rem 0;
+    }
+
+    .videos{
+        width: 60vw;
+    }
+
+    .images{
+        width: 60vw;
+    }
+
+    .feedback .form input{
+        margin: .75rem 0;
+        font-size: .75rem;
+    }
+
+    .feedback p{
+        text-align: center;
+        width: 80%;
+    }
+
+    .landingScreen button.main{
+        width: 20rem;
+        height: 3rem;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+
+    .mainvideo .videos{
+        width: auto;
+    }
+}
+
+@media screen and (max-width: 380px){
+    .landingScreen button.main{
+        width: 10rem;
+        font-size: .75rem;
+    }
+    .landingScreen{
+        padding-top: 5rem;
+    }
+
+    .landingScreenText h1{
+        font-size: var(--fontSizeSm);
+    }
+
+    .landingScreenText p{
+        font-size: .75rem;
+    }
+
+    .images{
+        width: 70vw;
+    }
+
+    .videos{
+        width: 70vw;
+    }
+
+    .exp-button{
+        height: 4rem;
+        width: 90%;
+    }
+
+    .jsdocShowcaseBloc{
+        padding: 2rem 1rem;
+    }
+
+    .jsdocShowcaseBloc h1{
+        font-size: var(--fontSizeMd);
+    }
+
+    .jsdocShowcaseBloc h2{
+        font-size: var(--fontSizeSm);
+    }
+
+    .jsdocShowcaseBloc p{
+        font-size: 1rem
+    }
+
+    .videoBloc{
+        margin-top: 1rem;
+    }
+
+    .blocText{
+        margin-top: 0;
+    }
+
+    .bloc:last-child{
+        flex-direction: column;
+        margin-bottom: 2rem;
+    }
+
+    .button{
+        width: 8rem;
+        height: 3rem;
+    }
+
+    .mainvideo{
+        width: auto;
     }
 }

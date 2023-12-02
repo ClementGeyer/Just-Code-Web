@@ -84,7 +84,7 @@ export default function Home() {
                 <><div className="bloc">
                     <div className="blocText">
                         <h3>Step 1: What is handled?</h3>
-                        <p>JustCode's docstring auto-comment feature handles the description of various JavaScript function types, including function expressions, arrow functions, and regular functions. This automatic documentation ensures clarity and consistency in your codebase</p>
+                        <p>JustCode docstring auto-comment feature handles the description of various JavaScript function types, including function expressions, arrow functions, and regular functions. This automatic documentation ensures clarity and consistency in your codebase</p>
                     </div>
                     <div className='videoBloc'>
                       <img
@@ -132,7 +132,7 @@ export default function Home() {
                 <><div className="bloc">
                     <div className="blocText">
                         <h3>Single line comment</h3>
-                        <p>Simplify your coding experience with JustCode's single-line comment functionality. As you start typing a comment, JustCode takes the guesswork out of it by suggesting relevant comments based on the next line. This simplyfies the commenting process, making it more intuitive and less time-consuming.</p>
+                        <p>Simplify your coding experience with JustCode single-line comment functionality. As you start typing a comment, JustCode takes the guesswork out of it by suggesting relevant comments based on the next line. This simplyfies the commenting process, making it more intuitive and less time-consuming.</p>
                     </div>
                     <div className='videoBloc'>
                       <video

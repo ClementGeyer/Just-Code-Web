@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import '../styles/Success.css'
 import '../styles/globals.css'
+import { NextSeo } from 'next-seo';
 
 /**
  * @module Success
@@ -18,6 +19,10 @@ export default async function Success() {
 
     return(
         <div className="paymentSuccess">
+             <NextSeo
+                title="JustCodeAI - Payment success"
+                description="Success page when client purchases the VSCode extension."
+            />
             <div className="paymentSuccessContent">
                 <h1>Your payment has been accepted</h1>
                 <div className="wrapperSuccess"> 

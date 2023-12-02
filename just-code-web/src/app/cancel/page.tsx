@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import '../styles/Cancel.css'
 import '../styles/globals.css'
+import { NextSeo } from 'next-seo';
 
 /**
  * @module Cancel
@@ -24,6 +25,10 @@ export default async function Cancel() {
 
     return(
         <div className="paymentError">
+            <NextSeo
+                title="JustCodeAI - Payment refused"
+                description="Errpr page when client purchases the VSCode extension."
+            />
             <div className="paymentErrorContent">
                 <h1>Your payment has been refused</h1>
                 <div className="wrapperCancel"> 

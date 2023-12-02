@@ -5,6 +5,7 @@ import '../styles/globals.css'
 import { createCheckoutSession, findOrCreateUser } from '../api';
 import { useSession } from 'next-auth/react';
 import { signIn } from 'next-auth/react';
+import { NextSeo } from 'next-seo';
 
 /**
  * @module Pricing
@@ -62,6 +63,10 @@ export default function Pricing() {
 
     return(
         <div className='pricing'> 
+            <NextSeo
+                title="JustCodeAI - Pricing page"
+                description="A page that showcases the pricing plan for JustCode extension."
+            />
             <h1>Our pricing plans!</h1>
 
             <div className="switchWrap">

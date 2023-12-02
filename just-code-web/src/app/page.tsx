@@ -4,6 +4,7 @@ import InputBar from './components/InputBar';
 import { sendFeedback } from './api';
 import './styles/globals.css'
 import './styles/LandingPage.css'
+import { NextSeo } from 'next-seo';
 
 /**
  * @module Home
@@ -44,6 +45,10 @@ export default function Home() {
 
   return (
     <div className='main'>
+      <NextSeo
+        title="JustCodeAI - Landing Page"
+        description="Landing page for the JustCode website."
+      />
       <div className="landingPage">
           <div className='landingScreen'>
               <div className='landingScreenText'>

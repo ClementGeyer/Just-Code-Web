@@ -5,7 +5,7 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 
 export const metadata = {
   title: 'JustCodeAI',
-  description: 'Home Page',
+  description: 'JustCode is an AI-powered VSCode code commenting tool for JavaScript projects. It can generate JSDoc compatible comments.',
 }
 
 /**

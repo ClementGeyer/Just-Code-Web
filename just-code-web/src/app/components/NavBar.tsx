@@ -32,7 +32,7 @@ export default function NavBar() {
 
     return(
         <div className="navbar">
-            <a href='/'><Image src={logo} className="navbarLogo" alt="Logo"/></a>
+            <a href='/'><Image src={logo} className="navbarLogo" alt="Logo" title="Logo"/></a>
             <div className="navbarElements">
                 <Link href="/"><p className={pathname === '/' ? 'colored' : 'pLinksHover'}>Home</p></Link>
                 <Link href="/pricing"><p className={pathname === '/pricing' ? 'colored' : 'pLinksHover'}>Pricing</p></Link>

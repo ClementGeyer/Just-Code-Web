@@ -5,7 +5,7 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 
 export const metadata = {
   title: 'JustCode',
-  description: 'AI generated comments',
+  description: 'Home Page',
 }
 
 /**
@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="stylesheet" href="/node_modules/@fortawesome/fontawesome-free/css/all.css"/>
+        <link rel="canonical" href="/node_modules/@fortawesome/fontawesome-free/css/all.css"/>
         {process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS ? (
             <GoogleAnalytics ga_id= 
             {process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS} />

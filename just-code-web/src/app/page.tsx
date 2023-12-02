@@ -58,7 +58,7 @@ export default function Home() {
               </div>
               <div className='videoBloc mainvideo'>
               <video
-                  src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/rxv9ygvqxnxlvejggt6f"
+                  src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/pxefjh25bjyltzh7w6mo"
                   className='videos'
                   autoPlay
                   muted
@@ -91,7 +91,7 @@ export default function Home() {
                 <div className="bloc">
                       <div className='videoBloc'>
                       <video
-                        src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/oxa3oz6clizepxcgsjtp"
+                        src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/eaoujp1r04sfoolrj3zf"
                         className='videos'
                         autoPlay
                         muted
@@ -131,7 +131,7 @@ export default function Home() {
                     </div>
                     <div className='videoBloc'>
                       <video
-                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/qrx6wfo6drp2ycceccmb"
+                      src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/pnhd5ww3oeuc8v2q1pep"
                       className='videos'
                       autoPlay
                       muted

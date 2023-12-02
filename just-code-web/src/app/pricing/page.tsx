@@ -5,6 +5,7 @@ import '../styles/globals.css'
 import { createCheckoutSession, findOrCreateUser } from '../api';
 import { useSession } from 'next-auth/react';
 import { signIn } from 'next-auth/react';
+import { useRouter } from 'next/navigation'
 
 /**
  * @module Pricing
@@ -23,6 +24,8 @@ export default function Pricing() {
     const [isYearly, setIsYearly] = useState(false)
 
     const { status, data } = useSession()
+
+    const router = useRouter()
 
 	/**
 	 * @function
@@ -48,7 +51,7 @@ export default function Pricing() {
         if (status === "authenticated" && data.user?.email) {
             createCheckoutSession(isYearly, data.user.email).then(response => {
                 if(response) {
-                    window.location.href = response
+                    router.push(response)
                 }
             })
             .catch((error) => {

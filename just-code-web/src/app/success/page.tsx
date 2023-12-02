@@ -19,7 +19,7 @@ export default async function Success() {
     return(
         <div className="paymentSuccess">
             <div className="paymentSuccessContent">
-                <h2>Your payment has been accepted</h2>
+                <h1>Your payment has been accepted</h1>
                 <div className="wrapperSuccess"> 
                     <svg className="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
                         <circle className="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>

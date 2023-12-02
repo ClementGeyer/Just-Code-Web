@@ -25,7 +25,7 @@ export default async function Cancel() {
     return(
         <div className="paymentError">
             <div className="paymentErrorContent">
-                <h2>Your payment has been refused</h2>
+                <h1>Your payment has been refused</h1>
                 <div className="wrapperCancel"> 
                     <svg className="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
                         <circle className="checkmark_circle" cx="26" cy="26" r="25" fill="none"/>

@@ -36,7 +36,7 @@
     border: 5px solid var(--dark-main-color);
 }
 
-.paymentSuccess .paymentSuccessContent h2 {
+.paymentSuccess .paymentSuccessContent h1 {
     margin-top: 2rem;
     text-align: center;
     color: white;

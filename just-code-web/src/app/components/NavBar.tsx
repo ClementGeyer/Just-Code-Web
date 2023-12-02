@@ -39,7 +39,7 @@ export default function NavBar() {
                 { status === "authenticated" ? (
                     <>
                         <Link href="/dashboard"><p className={pathname === '/dashboard' ? 'colored' : 'pLinksHover'}>Dashboard</p></Link>
-                        <a className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} style={{color: "#ffffff"}} /></a>
+                        <button className="logout" onClick={() => signOut()}><FontAwesomeIcon icon={faRightFromBracket} style={{color: "#ffffff"}} /></button>
                     </>
                 ) : status === "loading" ? (
                     <>
@@ -47,10 +47,10 @@ export default function NavBar() {
                     </>
                 )
                 : (
-                    <a className="loginGithub" onClick={() => signIn("github")}>
+                    <button className="loginGithub" onClick={() => signIn("github")}>
                         <Image className="gitHubLogo" src={gitHubLogo} alt="gitHubLogo"/>
                         <p>|  Login with GitHub</p>
-                    </a>
+                    </button>
                 )}
             </div>
         </div>

@@ -48,7 +48,7 @@ export default function Pricing() {
         if (status === "authenticated" && data.user?.email) {
             createCheckoutSession(isYearly, data.user.email).then(response => {
                 if(response) {
-                    window.location.href = response
+                    window.open(response)
                 }
             })
             .catch((error) => {

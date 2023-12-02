@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://justcodeai.com
+
+# Sitemaps
+Sitemap: https://justcodeai.com/sitemap.xml

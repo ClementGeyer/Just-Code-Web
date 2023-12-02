@@ -55,11 +55,11 @@ export default function Home() {
                   <h1>Spend Less Time Commenting, <span>More Time Innovating</span></h1>
                   <p>Simplify Your Workflow, let AI Handle Your Comments</p>
                   <ul>
-                      <li>Boost Your Efficiency</li>
-                      <li>Accurate comments</li>
-                      <li>Generate JSDoc documentation website</li>
+                      <li>Time-Saving Code Commenting</li>
+                      <li>Intelligent Docstring Generation</li>
+                      <li>Effortless Team Collaboration</li>
                   </ul>
-                  <button className='button main' onClick={() => window.location.href = "https://marketplace.visualstudio.com/items?itemName=CGEDev.justcodeai"}>Get started for free</button>
+                  <button className='button main' onClick={() => window.location.href = "https://marketplace.visualstudio.com/items?itemName=CGEDev.justcodeai"}>Try for Free!</button>
               </div>
               <div className='videoBloc mainvideo'>
               <video
@@ -78,13 +78,13 @@ export default function Home() {
               <button className={premiumExplanation ? 'exp-button ' : 'exp-button selected'} onClick={() => setPremiumExplanation(false)}>Basic</button>
               <button className={premiumExplanation ? 'exp-button selected' : 'exp-button'} onClick={() => setPremiumExplanation(true)}>Premium</button>
             </div>
-            <h2 className='jsdocShowcaseTitle'>How It Works?</h2>
+            <h2 className='jsdocShowcaseTitle'>Enhance Collaboration and Productivity with JustCode</h2>
             {
               premiumExplanation && 
                 <><div className="bloc">
                     <div className="blocText">
                         <h3>Step 1: What is handled?</h3>
-                        <p>JustCode docstring auto-comment function will describe your JS functions such as function expressions, arrow functions and regular functions.</p>
+                        <p>JustCode's docstring auto-comment feature handles the description of various JavaScript function types, including function expressions, arrow functions, and regular functions. This automatic documentation ensures clarity and consistency in your codebase</p>
                     </div>
                     <div className='videoBloc'>
                       <img
@@ -105,14 +105,14 @@ export default function Home() {
                       ></video>
                       </div>
                     <div className="blocText">
-                        <h3>Step 2: Generate the comments</h3>
-                        <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
+                        <h3>Step 2: Generate comments</h3>
+                        <p>JustCode simplifies the commenting process. Writing comments is crucial for team collaboration, but it can be time-consuming. With JustCode, you can efficiently generate comments, allowing your team to allocate time to more important coding tasks.</p>
                     </div>
                 </div>
                 <div className="bloc">
                     <div className="blocText">
                         <h3>Step 3: Generate website documentation</h3>
-                        <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
+                        <p>JustCode takes the generated comments a step further by enabling the creation of website documentation. This means you can effortlessly convert your code comments into a structured website documentation format. The result is a well-organized and accessible documentation without the need for additional effort</p>
                     </div>
                     <div className='videoBloc'>
                       <video
@@ -132,7 +132,7 @@ export default function Home() {
                 <><div className="bloc">
                     <div className="blocText">
                         <h3>Single line comment</h3>
-                        <p>To use the single line comment, you just need to begin typing a comment like shown in the video and JustCode will automatically suggest you a comment based on the following line.</p>
+                        <p>Simplify your coding experience with JustCode's single-line comment functionality. As you start typing a comment, JustCode takes the guesswork out of it by suggesting relevant comments based on the next line. This simplyfies the commenting process, making it more intuitive and less time-consuming.</p>
                     </div>
                     <div className='videoBloc'>
                       <video

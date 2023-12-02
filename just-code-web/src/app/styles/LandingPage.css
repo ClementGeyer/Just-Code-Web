@@ -58,6 +58,7 @@
 }
 
 .jsdocShowcaseBloc h2 {
+    font-size: var(--fontSizeLg);
     text-align: center;
     color: var(--blue)
 }
@@ -216,10 +217,6 @@
         font-size: var(--fontSizeMd);
     }
 
-    .jsdocShowcaseBloc h2{
-        font-size: var(--fontSizeXl);
-    }
-
     .images{
         width: 35vw;
     }
@@ -316,7 +313,9 @@
     }
 
     .blocText p{
+        margin: auto;
         margin-top: 1rem;
+        width: 85%;
     }
 
     .h1-reverse{
@@ -367,6 +366,10 @@
     .mainvideo .videos{
         width: auto;
     }
+
+    .jsdocShowcaseBloc h3{
+        font-size: 1.3rem;
+    }
 }
 
 @media screen and (max-width: 380px){
@@ -410,10 +413,6 @@
         font-size: var(--fontSizeMd);
     }
 
-    .jsdocShowcaseBloc h3{
-        font-size: var(--fontSizeSm);
-    }
-
     .jsdocShowcaseBloc p{
         font-size: 1rem
     }
@@ -424,6 +423,10 @@
 
     .blocText{
         margin-top: 0;
+    }
+
+    .blocText p{
+        font-size: .8rem;
     }
 
     .bloc:last-child{

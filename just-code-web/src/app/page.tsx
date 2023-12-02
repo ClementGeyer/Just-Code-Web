@@ -73,12 +73,12 @@ export default function Home() {
               <button className={premiumExplanation ? 'exp-button ' : 'exp-button selected'} onClick={() => setPremiumExplanation(false)}>Basic</button>
               <button className={premiumExplanation ? 'exp-button selected' : 'exp-button'} onClick={() => setPremiumExplanation(true)}>Premium</button>
             </div>
-            <h1 className='jsdocShowcaseTitle'>How It Works?</h1>
+            <h2 className='jsdocShowcaseTitle'>How It Works?</h2>
             {
               premiumExplanation && 
                 <><div className="bloc">
                     <div className="blocText">
-                        <h2>Step 1: What is handled?</h2>
+                        <h3>Step 1: What is handled?</h3>
                         <p>JustCode docstring auto-comment function will describe your JS functions such as function expressions, arrow functions and regular functions.</p>
                     </div>
                     <div className='videoBloc'>
@@ -100,13 +100,13 @@ export default function Home() {
                       ></video>
                       </div>
                     <div className="blocText">
-                        <h2>Step 2: Generate the comments</h2>
+                        <h3>Step 2: Generate the comments</h3>
                         <p>Writing comments helps a lot when you’re working in a team but are time consuming and can be easily delegated to an AI ! </p>
                     </div>
                 </div>
                 <div className="bloc">
                     <div className="blocText">
-                        <h2>Step 3: Generate website documentation</h2>
+                        <h3>Step 3: Generate website documentation</h3>
                         <p>Generating comments with JustCode allows you to visualize your documentation as a website in no time without even thinking about your comments !</p>
                     </div>
                     <div className='videoBloc'>
@@ -126,7 +126,7 @@ export default function Home() {
               !premiumExplanation && 
                 <><div className="bloc">
                     <div className="blocText">
-                        <h2>Single line comment</h2>
+                        <h3>Single line comment</h3>
                         <p>To use the single line comment, you just need to begin typing a comment like shown in the video and JustCode will automatically suggest you a comment based on the following line.</p>
                     </div>
                     <div className='videoBloc'>
@@ -144,7 +144,7 @@ export default function Home() {
           </div>
 
           <div className="feedback">
-              <h1>Send a feedback</h1>
+              <h2>Send a feedback</h2>
               <p>Any constructive feedback will be greatly appreciated !</p>
               { thanksReport && <p className="feedbackThanks">Your report has been submitted and will be checked, thank you for supporting!</p> }
               <form className="form" onSubmit={handleFeedbackSubmit}>

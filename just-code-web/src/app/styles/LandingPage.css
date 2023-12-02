@@ -57,12 +57,12 @@
     font-size: 4rem;
 }
 
-.jsdocShowcaseBloc h1 {
+.jsdocShowcaseBloc h2 {
     text-align: center;
     color: var(--blue)
 }
 
-.jsdocShowcaseBloc h2{
+.jsdocShowcaseBloc h3{
     text-align: center;
     font-size: var(--fontSizeLg);
     color: var(--grey)
@@ -157,8 +157,9 @@
     padding-top: 4rem
 }
 
-.feedback h1{
+.feedback h2{
     color: white;
+    font-size: var(--fontSizeLg);
 }
 
 .feedback p{
@@ -211,11 +212,11 @@
         font-size: var(--fontSizeSm);
     }
 
-    .blocText h2{
+    .blocText h3{
         font-size: var(--fontSizeMd);
     }
 
-    .jsdocShowcaseBloc h1{
+    .jsdocShowcaseBloc h2{
         font-size: var(--fontSizeXl);
     }
 
@@ -237,7 +238,7 @@
         margin-top: 2rem;
     }
 
-    .landingScreenText h1{
+    .landingScreenText h2{
         font-size: var(--fontSizeLg);
     }
 
@@ -369,6 +370,9 @@
 }
 
 @media screen and (max-width: 380px){
+    .feedback h2{
+        font-size: var(--fontSizeMd);
+    }
     .landingScreen button.main{
         width: 10rem;
         font-size: .75rem;
@@ -377,7 +381,7 @@
         padding-top: 5rem;
     }
 
-    .landingScreenText h1{
+    .landingScreenText h2{
         font-size: var(--fontSizeSm);
     }
 
@@ -402,11 +406,11 @@
         padding: 2rem 1rem;
     }
 
-    .jsdocShowcaseBloc h1{
+    .jsdocShowcaseBloc h2{
         font-size: var(--fontSizeMd);
     }
 
-    .jsdocShowcaseBloc h2{
+    .jsdocShowcaseBloc h3{
         font-size: var(--fontSizeSm);
     }
 

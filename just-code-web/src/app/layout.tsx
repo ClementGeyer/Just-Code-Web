@@ -4,7 +4,7 @@ import { Analytics } from '@vercel/analytics/react';
 import GoogleAnalytics from "./components/GoogleAnalytics";
 
 export const metadata = {
-  title: 'JustCode',
+  title: 'JustCodeAI',
   description: 'Home Page',
 }
 

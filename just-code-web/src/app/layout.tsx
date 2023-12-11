@@ -2,6 +2,7 @@ import AuthProvider from './context/AuthProvider'
 import NavBar from './components/NavBar'
 import { Analytics } from '@vercel/analytics/react';
 import GoogleAnalytics from "./components/GoogleAnalytics";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 export const metadata = {
   title: 'JustCodeAI',
@@ -41,6 +42,7 @@ export default function RootLayout({
         <AuthProvider>
           <NavBar/>
           {children}
+          <SpeedInsights />
           <Analytics />
         </AuthProvider>
       </body>

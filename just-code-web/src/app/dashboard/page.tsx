@@ -4,7 +4,6 @@ import { findOrCreateUser } from "../api";
 import '../styles/Dashboard.css'
 import '../styles/globals.css'
 import CancelSubscriptionButton from "../components/CancelSubscriptionButton";
-import { NextSeo } from "next-seo";
 
 /**
  * @module Dashboard
@@ -70,10 +69,6 @@ export default async function Dashboard() {
 
       return (
         <div className="dashboard"> 
-          <NextSeo
-              title="JustCodeAI - Dashboard page"
-              description="The dashboard page where the user can manage it's plan."
-          />
           <h1>Hello {user.name} !</h1>
           <p>Your plan: {user.premium ? "Premium" : "Free"}</p>
           {

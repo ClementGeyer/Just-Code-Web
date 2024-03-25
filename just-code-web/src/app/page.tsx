@@ -63,7 +63,7 @@ export default function Home() {
               </div>
               <div className='videoBloc mainvideo'>
               <video
-                  src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/pxefjh25bjyltzh7w6mo"
+                  src="https://res.cloudinary.com/dmrglssqn/video/upload/f_auto:video,q_auto/rxv9ygvqxnxlvejggt6f"
                   className='videos'
                   autoPlay
                   muted
